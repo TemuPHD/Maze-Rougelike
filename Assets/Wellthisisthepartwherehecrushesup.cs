@@ -50,7 +50,17 @@ public class Wellthisisthepartwherehecrushesup : MonoBehaviour
                     {
                         if(Crushz > -1)
                         {
-                            gameObject.transform.position = new Vector3(gameObject.transform.position.x,gameObject.transform.position.y,(gameObject.transform.position.z)-0.1f-Crushtime.crushtime-delay);
+                            if(Crushz < 28)
+                                {
+                                    if(Crushz < 25)
+                                    {
+                                        gameObject.transform.position = new Vector3(gameObject.transform.position.x,gameObject.transform.position.y,(gameObject.transform.position.z)-0.1f-Crushtime.crushtime-delay);
+                                    }
+                                    else
+                                    gameObject.transform.position = new Vector3(gameObject.transform.position.x,gameObject.transform.position.y,(gameObject.transform.position.z)-0.05f-Crushtime.crushtime-delay);
+                                }
+                                else
+                            gameObject.transform.position = new Vector3(gameObject.transform.position.x,gameObject.transform.position.y,(gameObject.transform.position.z)-0.03f-Crushtime.crushtime-delay);
                         }
                         else
                         {
@@ -61,6 +71,16 @@ public class Wellthisisthepartwherehecrushesup : MonoBehaviour
                     {
                         if(Crushz < 30)
                         {
+                            if(Crushz > 25)
+                                {
+                                    if(Crushz > 28)
+                                    {
+                                        gameObject.transform.position = new Vector3(gameObject.transform.position.x,gameObject.transform.position.y,(gameObject.transform.position.z)+0.03f+(Crushtime.crushtime*0.025f)+delay);
+                                    }
+                                    else
+                                    gameObject.transform.position = new Vector3(gameObject.transform.position.x,gameObject.transform.position.y,(gameObject.transform.position.z)+0.1f+(Crushtime.crushtime*0.025f)+delay);
+                                }
+                                else
                             gameObject.transform.position = new Vector3(gameObject.transform.position.x,gameObject.transform.position.y,(gameObject.transform.position.z)+0.3f+(Crushtime.crushtime*0.025f)+delay);
                         }
                         else

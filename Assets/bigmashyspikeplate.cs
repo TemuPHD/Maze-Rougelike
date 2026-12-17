@@ -50,7 +50,17 @@ public class bigmashyspikeplate : MonoBehaviour
                     {
                         if(Crushz > -1)
                         {
-                            gameObject.transform.position = new Vector3(gameObject.transform.position.x,gameObject.transform.position.y,(gameObject.transform.position.z)-0.043f-(Crushtime.crushtime*0.03f)-delay);
+                            if(Crushz < 28)
+                                {
+                                    if(Crushz < 25)
+                                    {
+                                        gameObject.transform.position = new Vector3(gameObject.transform.position.x,gameObject.transform.position.y,(gameObject.transform.position.z)-0.043f-Crushtime.crushtime-delay);
+                                    }
+                                    else
+                                    gameObject.transform.position = new Vector3(gameObject.transform.position.x,gameObject.transform.position.y,(gameObject.transform.position.z)-0.023f-Crushtime.crushtime-delay);
+                                }
+                                else
+                            gameObject.transform.position = new Vector3(gameObject.transform.position.x,gameObject.transform.position.y,(gameObject.transform.position.z)-0.013f-Crushtime.crushtime-delay);
                         }
                         else
                         {
@@ -61,7 +71,17 @@ public class bigmashyspikeplate : MonoBehaviour
                     {
                         if(Crushz < 30)
                         {
-                            gameObject.transform.position = new Vector3(gameObject.transform.position.x,gameObject.transform.position.y,(gameObject.transform.position.z)+0.17f+(Crushtime.crushtime*0.015f)+delay);
+                            if(Crushz > 25)
+                                {
+                                    if(Crushz > 28)
+                                    {
+                                        gameObject.transform.position = new Vector3(gameObject.transform.position.x,gameObject.transform.position.y,(gameObject.transform.position.z)+0.01f+(Crushtime.crushtime*0.025f)+delay);
+                                    }
+                                    else
+                                    gameObject.transform.position = new Vector3(gameObject.transform.position.x,gameObject.transform.position.y,(gameObject.transform.position.z)+0.05f+(Crushtime.crushtime*0.025f)+delay);
+                                }
+                                else
+                            gameObject.transform.position = new Vector3(gameObject.transform.position.x,gameObject.transform.position.y,(gameObject.transform.position.z)+0.015f+(Crushtime.crushtime*0.025f)+delay);
                         }
                         else
                         {

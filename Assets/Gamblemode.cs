@@ -4,7 +4,7 @@ using UnityEngine;
 
 public class Gamblemode : MonoBehaviour
 {
-    private float Jackpot = 0;
+    public static float Jackpot = 0;
     private bool gamblelock = false;
     public static bool LETSGOGAMBLING = false;
     // Start is called before the first frame update

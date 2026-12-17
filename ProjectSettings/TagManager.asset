@@ -19,6 +19,9 @@ TagManager:
   - EmergencyR
   - Musicstart
   - Musicstop
+  - mud
+  - confusing
+  - blinding
   layers:
   - Default
   - TransparentFX
