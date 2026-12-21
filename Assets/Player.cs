@@ -24,7 +24,9 @@ public class Player : MonoBehaviour
    private bool icy = false;
    private bool disort = false;
    private bool burst = false;
-   private float direction = 0;
+   private bool burstsight = false;
+   private bool burstsightprime = false;
+   private float direction = 10;
    
    public Vector3 Randomcell(int width, int height)
    {
@@ -239,6 +241,46 @@ public class Player : MonoBehaviour
     }
     void Update()
     {
+      if(swapit == true)
+      {
+         burstsight = false;
+      }
+      if(burst == true)
+      {
+         burstsightprime = true;
+      }
+      if(burstsightprime == true)
+      {
+         if(burst == false)
+         {
+            burstsight = true;
+            burstsightprime = false;
+         }
+      }
+      if(direction == 0)
+      {
+         if(burstsight == true)
+         {
+            transform.eulerAngles = new Vector3(transform.localEulerAngles.x, transform.localEulerAngles.y+70f, 0f);
+         }
+         else{
+         if(muddy == true)
+         {
+            transform.eulerAngles = new Vector3(transform.localEulerAngles.x, transform.localEulerAngles.y+2f, 0f);
+         }
+         else
+         {
+            if(icy == true)
+            {
+               transform.eulerAngles = new Vector3(transform.localEulerAngles.x, transform.localEulerAngles.y+70f, 0f);
+            }
+            else
+            {
+               transform.eulerAngles = new Vector3(transform.localEulerAngles.x, transform.localEulerAngles.y+7f, 0f);
+            }
+         }
+         }
+      }
       if(swapit == true){
       if(muddy == true)
       {

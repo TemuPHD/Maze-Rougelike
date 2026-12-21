@@ -4,8 +4,10 @@ using UnityEngine;
 
 public class bigmashyspikeplate : MonoBehaviour
 {
+    private AudioSource audioSource;
     private bool Crusherlock = false;
     private bool Crushreset = false;
+    private bool audiolock = false;
     private float Crushz;
     private float delay = 0;
     private bool delaylock;
@@ -55,6 +57,16 @@ public class bigmashyspikeplate : MonoBehaviour
                                     if(Crushz < 25)
                                     {
                                         gameObject.transform.position = new Vector3(gameObject.transform.position.x,gameObject.transform.position.y,(gameObject.transform.position.z)-0.043f-Crushtime.crushtime-delay);
+                                        if(Crushz < 1.5)
+                                        {
+                                            if(audiolock == false)
+                                            {
+                                                
+                                            audioSource = GetComponent<AudioSource>();
+         audioSource.Play();
+         audiolock = true;
+                                            }
+                                        }
                                     }
                                     else
                                     gameObject.transform.position = new Vector3(gameObject.transform.position.x,gameObject.transform.position.y,(gameObject.transform.position.z)-0.023f-Crushtime.crushtime-delay);
@@ -64,6 +76,7 @@ public class bigmashyspikeplate : MonoBehaviour
                         }
                         else
                         {
+                            audiolock = false;
                             Crushreset = true;
                         }
                     }
