@@ -27,6 +27,7 @@ public class Player : MonoBehaviour
    private bool burstsight = false;
    private bool burstsightprime = false;
    private float direction = 10;
+   private float yrot = 0;
    
    public Vector3 Randomcell(int width, int height)
    {
@@ -241,6 +242,11 @@ public class Player : MonoBehaviour
     }
     void Update()
     {
+      if(konamicheck.ksendplayer == true)
+      {
+         gameObject.transform.position = new Vector3(30.6f,6.42f,-84.62f);
+         konamicheck.ksendplayer = false;
+      }
       if(swapit == true)
       {
          burstsight = false;
@@ -259,6 +265,7 @@ public class Player : MonoBehaviour
       }
       if(direction == 0)
       {
+         yrot = transform.localEulerAngles.y;
          if(burstsight == true)
          {
             transform.eulerAngles = new Vector3(transform.localEulerAngles.x, transform.localEulerAngles.y+70f, 0f);
@@ -281,6 +288,79 @@ public class Player : MonoBehaviour
          }
          }
       }
+      if(direction == 1)
+      {
+         yrot = transform.localEulerAngles.y;
+         if(burstsight == true)
+         {
+            transform.eulerAngles = new Vector3(transform.localEulerAngles.x, transform.localEulerAngles.y-70f, 0f);
+         }
+         else{
+         if(muddy == true)
+         {
+            transform.eulerAngles = new Vector3(transform.localEulerAngles.x, transform.localEulerAngles.y-2f, 0f);
+         }
+         else
+         {
+            if(icy == true)
+            {
+               transform.eulerAngles = new Vector3(transform.localEulerAngles.x, transform.localEulerAngles.y-70f, 0f);
+            }
+            else
+            {
+               transform.eulerAngles = new Vector3(transform.localEulerAngles.x, transform.localEulerAngles.y-7f, 0f);
+            }
+         }
+         }
+      }
+      if(direction == 2)
+      {
+         if(burstsight == true)
+         {
+            transform.eulerAngles = new Vector3(transform.localEulerAngles.x+70f, transform.localEulerAngles.y, transform.localEulerAngles.z+70f);
+         }
+         else{
+         if(muddy == true)
+         {
+            transform.eulerAngles = new Vector3(transform.localEulerAngles.x+2f, transform.localEulerAngles.y, transform.localEulerAngles.z+2f);
+         }
+         else
+         {
+            if(icy == true)
+            {
+               transform.eulerAngles = new Vector3(transform.localEulerAngles.x+70f, transform.localEulerAngles.y, transform.localEulerAngles.z+70f);
+            }
+            else
+            {
+               transform.eulerAngles = new Vector3(transform.localEulerAngles.x+7f, transform.localEulerAngles.y, transform.localEulerAngles.z+7f);
+            }
+         }
+         }
+      }
+      if(direction == 3)
+      {
+         if(burstsight == true)
+         {
+            transform.eulerAngles = new Vector3(transform.localEulerAngles.x-70f, transform.localEulerAngles.y, transform.localEulerAngles.z-70f);
+         }
+         else{
+         if(muddy == true)
+         {
+            transform.eulerAngles = new Vector3(transform.localEulerAngles.x-2f, transform.localEulerAngles.y, transform.localEulerAngles.z-2f);
+         }
+         else
+         {
+            if(icy == true)
+            {
+               transform.eulerAngles = new Vector3(transform.localEulerAngles.x-70f, transform.localEulerAngles.y, transform.localEulerAngles.z-70f);
+            }
+            else
+            {
+               transform.eulerAngles = new Vector3(transform.localEulerAngles.x-7f, transform.localEulerAngles.y, transform.localEulerAngles.x-7f);
+            }
+         }
+         }
+      }
       if(swapit == true){
       if(muddy == true)
       {
@@ -293,7 +373,7 @@ public class Player : MonoBehaviour
       Player.PlaXer = transform.position.x;
       Player.PlaYer = transform.position.y;
       if(Pathcreate.pathdone == true){
-         m_Rigidbody.constraints = RigidbodyConstraints.None;
+         m_Rigidbody.constraints = RigidbodyConstraints.FreezeRotation;
          if (Input.GetKeyDown(KeyCode.D))
      {
       direction = 0;
@@ -513,10 +593,10 @@ public class Player : MonoBehaviour
       }
       if(Player.inshop == true)
       {
-         m_Rigidbody.constraints = RigidbodyConstraints.None;
+         m_Rigidbody.constraints = RigidbodyConstraints.FreezeRotation;
          if (Input.GetKeyDown(KeyCode.D))
      {
-        
+        direction = 0;
         UnityEngine.Rigidbody rb;
         rb = GetComponent<Rigidbody>();
         rb.velocity = new Vector3(5.0f,0.0f,0.0f);
@@ -524,6 +604,7 @@ public class Player : MonoBehaviour
      }   
      if (Input.GetKeyDown(KeyCode.A))
      {
+      direction = 1;
          if(Mathf.Round(Player.PlaXer) == Mathf.Round(Mudplace.Muddy1x)){
             if(Mathf.Round(Player.PlaYer) == Mathf.Round(Mudplace.Muddy1y)){
                UnityEngine.Rigidbody rb;
@@ -545,6 +626,7 @@ public class Player : MonoBehaviour
      }   
      if (Input.GetKeyDown(KeyCode.W))
      {
+      direction = 2;
        if(Mathf.Round(Player.PlaXer) == Mathf.Round(Mudplace.Muddy1x)){
             if(Mathf.Round(Player.PlaYer) == Mathf.Round(Mudplace.Muddy1y)){
                UnityEngine.Rigidbody rb;
@@ -566,6 +648,7 @@ public class Player : MonoBehaviour
      }   
      if (Input.GetKeyDown(KeyCode.S))
      {
+      direction = 3;
        if(Mathf.Round(Player.PlaXer) == Mathf.Round(Mudplace.Muddy1x)){
             if(Mathf.Round(Player.PlaYer) == Mathf.Round(Mudplace.Muddy1y)){
                UnityEngine.Rigidbody rb;

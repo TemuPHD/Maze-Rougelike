@@ -16,7 +16,7 @@ public class hidesight : MonoBehaviour
         if (Pathcreate.pathdone == true)
         {
             if(Player.BlindMe == false)
-            gameObject.transform.position = new Vector3(-13.7f,0,-99);
+            gameObject.transform.position = new Vector3(-13.7f,0,-999);
             else
             gameObject.transform.position = new Vector3(-13.7f,0,-2.6f);
         }
