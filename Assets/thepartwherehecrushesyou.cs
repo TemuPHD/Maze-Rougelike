@@ -4,8 +4,10 @@ using UnityEngine;
 
 public class thepartwherehecrushesyou : MonoBehaviour
 {
+    private AudioSource audioSource;
     private bool Crusherlock = false;
     private bool Crushreset = false;
+    private bool audiolock = false;
     private float Crushz;
     private float delay = 0;
     private bool delaylock;
@@ -54,6 +56,16 @@ public class thepartwherehecrushesyou : MonoBehaviour
                                     if(Crushz < 25)
                                     {
                                         gameObject.transform.position = new Vector3(gameObject.transform.position.x,gameObject.transform.position.y,(gameObject.transform.position.z)-0.1f-Crushtime.crushtime-delay);
+                                        if(Crushz < 3.5)
+                                        {
+                                            if(audiolock == false)
+                                            {
+                                                
+                                            audioSource = GetComponent<AudioSource>();
+         audioSource.Play();
+         audiolock = true;
+                                            }
+                                        }
                                     }
                                     else
                                     gameObject.transform.position = new Vector3(gameObject.transform.position.x,gameObject.transform.position.y,(gameObject.transform.position.z)-0.05f-Crushtime.crushtime-delay);
@@ -63,6 +75,7 @@ public class thepartwherehecrushesyou : MonoBehaviour
                         }
                         else
                         {
+                            audiolock = false;
                             Crushreset = true;
                         }
                     }

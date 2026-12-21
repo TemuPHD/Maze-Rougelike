@@ -9,10 +9,17 @@ public class Player : MonoBehaviour
    public static bool gameovermusic = false;
    public static bool swapit = false;
    public static bool BlindMe = false;
+   public static bool slidesound = false;
+   public static bool distortsound = false;
+   public static bool sdistortsound = false;
+   public static bool mudsound = false;
+   public static bool dmudsound = false;
+   public static bool burstnoise = false;
    public static float PlaXer;
    public static float PlaYer;
    public static float Wins;
    public static float BestWins;
+   public static float Gamblewins;
    private bool muddy = false;
    private bool icy = false;
    private bool disort = false;
@@ -74,6 +81,7 @@ public class Player : MonoBehaviour
         muddy = false;
         if(burst == true)
       {
+         burstnoise = true;
          if(direction == 0)
          {
             UnityEngine.Rigidbody rb;
@@ -137,9 +145,18 @@ public class Player : MonoBehaviour
       if (collision.gameObject.CompareTag("Retry"))
       {
          Player.gameovermusic = false;
+         if(Gamblemode.LETSGOGAMBLING == true)
+         {
+          if(Player.Wins > Player.Gamblewins)
+            {
+               Player.Gamblewins = Player.Wins;
+            }  
+         }
+         else{
          if(Player.Wins > Player.BestWins)
          {
             Player.BestWins = Player.Wins;
+         }
          }
          Player.Wins = 0;
          Visiontrack.camlock = 1;
@@ -246,11 +263,13 @@ public class Player : MonoBehaviour
                   UnityEngine.Rigidbody rb;
         rb = GetComponent<Rigidbody>();
         rb.velocity = new Vector3(0f,1.0f,0.0f);
+        dmudsound = true;
                }
                else{
                UnityEngine.Rigidbody rb;
         rb = GetComponent<Rigidbody>();
         rb.velocity = new Vector3(1.0f,0.0f,0.0f);
+        mudsound = true;
                }
             }
             else
@@ -262,11 +281,13 @@ public class Player : MonoBehaviour
                      UnityEngine.Rigidbody rb;
         rb = GetComponent<Rigidbody>();
         rb.velocity = new Vector3(0f,35.0f,0.0f);
+        sdistortsound = true;
                   }
                   else{
                   UnityEngine.Rigidbody rb;
         rb = GetComponent<Rigidbody>();
         rb.velocity = new Vector3(35.0f,0.0f,0.0f);
+        slidesound = true;
                   }
                }
                else{
@@ -275,6 +296,7 @@ public class Player : MonoBehaviour
                      UnityEngine.Rigidbody rb;
         rb = GetComponent<Rigidbody>();
         rb.velocity = new Vector3(0.0f,5.0f,0.0f);
+        distortsound = true;
                   }
                   else{
                UnityEngine.Rigidbody rb;
@@ -295,11 +317,13 @@ public class Player : MonoBehaviour
                   UnityEngine.Rigidbody rb;
         rb = GetComponent<Rigidbody>();
         rb.velocity = new Vector3(0f,-1.0f,0.0f);
+        dmudsound = true;
                }
                else{
                UnityEngine.Rigidbody rb;
         rb = GetComponent<Rigidbody>();
         rb.velocity = new Vector3(-1.0f,0.0f,0.0f);
+        mudsound = true;
                }
             }
             else
@@ -311,11 +335,13 @@ public class Player : MonoBehaviour
                      UnityEngine.Rigidbody rb;
         rb = GetComponent<Rigidbody>();
         rb.velocity = new Vector3(0f,-35.0f,0.0f);
+        sdistortsound = true;
                   }
                   else{
                   UnityEngine.Rigidbody rb;
         rb = GetComponent<Rigidbody>();
         rb.velocity = new Vector3(-35.0f,0.0f,0.0f);
+        slidesound = true;
                   }
                }
                else{
@@ -324,6 +350,7 @@ public class Player : MonoBehaviour
                      UnityEngine.Rigidbody rb;
         rb = GetComponent<Rigidbody>();
         rb.velocity = new Vector3(0.0f,-5.0f,0.0f);
+        distortsound = true;
                   }
                   else{
                UnityEngine.Rigidbody rb;
@@ -344,11 +371,13 @@ public class Player : MonoBehaviour
                      UnityEngine.Rigidbody rb;
         rb = GetComponent<Rigidbody>();
         rb.velocity = new Vector3(-1.0f,0.0f,0.0f);
+        dmudsound = true;
                   }
                   else{
                UnityEngine.Rigidbody rb;
         rb = GetComponent<Rigidbody>();
         rb.velocity = new Vector3(0.0f,1.0f,0.0f);
+        mudsound = true;
                   }
             }
             else
@@ -360,11 +389,13 @@ public class Player : MonoBehaviour
                      UnityEngine.Rigidbody rb;
         rb = GetComponent<Rigidbody>();
         rb.velocity = new Vector3(-35.0f,0.0f,0.0f);
+        sdistortsound = true;
                   }
                   else{
                UnityEngine.Rigidbody rb;
         rb = GetComponent<Rigidbody>();
         rb.velocity = new Vector3(0.0f,35.0f,0.0f);
+        slidesound = true;
                   }
                }
                else{
@@ -373,6 +404,7 @@ public class Player : MonoBehaviour
                      UnityEngine.Rigidbody rb;
         rb = GetComponent<Rigidbody>();
         rb.velocity = new Vector3(-5.0f,0.0f,0.0f);
+        distortsound = true;
                   }
                   else{
                UnityEngine.Rigidbody rb;
@@ -393,11 +425,13 @@ public class Player : MonoBehaviour
                      UnityEngine.Rigidbody rb;
         rb = GetComponent<Rigidbody>();
         rb.velocity = new Vector3(1.0f,0.0f,0.0f);
+        dmudsound = true;
                   }
                   else{
                UnityEngine.Rigidbody rb;
         rb = GetComponent<Rigidbody>();
         rb.velocity = new Vector3(0.0f,-1.0f,0.0f);
+        mudsound = true;
                   }
             }
             else
@@ -409,11 +443,13 @@ public class Player : MonoBehaviour
                      UnityEngine.Rigidbody rb;
         rb = GetComponent<Rigidbody>();
         rb.velocity = new Vector3(35.0f,0.0f,0.0f);
+        sdistortsound = true;
                   }
                   else{
                UnityEngine.Rigidbody rb;
         rb = GetComponent<Rigidbody>();
         rb.velocity = new Vector3(0.0f,-35.0f,0.0f);
+        slidesound = true;
                   }
                }
                else{
@@ -422,6 +458,7 @@ public class Player : MonoBehaviour
                      UnityEngine.Rigidbody rb;
         rb = GetComponent<Rigidbody>();
         rb.velocity = new Vector3(5.0f,0.0f,0.0f);
+        distortsound = true;
                   }
                   else{
                UnityEngine.Rigidbody rb;

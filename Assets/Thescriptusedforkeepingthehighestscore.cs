@@ -13,6 +13,11 @@ public class Thescriptusedforkeepingthehighestscore : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        if(Gamblemode.LETSGOGAMBLING == true)
+        {
+        GetComponent<TextMeshPro>().text = "Highscore: "+Player.Gamblewins;
+        }
+        else
         GetComponent<TextMeshPro>().text = "Highscore: "+Player.BestWins;
     }
 }
