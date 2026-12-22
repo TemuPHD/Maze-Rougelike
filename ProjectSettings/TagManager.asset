@@ -22,6 +22,12 @@ TagManager:
   - mud
   - confusing
   - blinding
+  - Drawzone
+  - Bdye
+  - Wdye
+  - Adye
+  - Rdye
+  - Gdye
   layers:
   - Default
   - TransparentFX

@@ -20,6 +20,7 @@ public class Player : MonoBehaviour
    public static float Wins;
    public static float BestWins;
    public static float Gamblewins;
+    public static float color = 1;
    private bool muddy = false;
    private bool icy = false;
    private bool disort = false;
@@ -65,6 +66,69 @@ public class Player : MonoBehaviour
         BlindMe = true;
         }
     }
+ 
+    private void OnTriggerStay(Collider draw)
+   { //+5.229 X
+      // -4.392 Y
+      if(draw.CompareTag("Drawzone"))
+        {
+         if(PlaXer < -29.719)
+         {
+            if(PlaYer > 14.972)
+            {
+               if (Input.GetKey(KeyCode.Space)){
+               if(color == 0)
+               {
+                  canva.canvacolor = 0;
+               }
+               if(color == 1)
+               {
+                  canva.canvacolor = 1;
+               }
+               if(color == 2)
+                  {
+                     canva.canvacolor = 2;
+                  }
+                  if(color == 3)
+                  {
+                     canva.canvacolor = 3;
+                  }
+                  if(color == 4)
+                  {
+                     canva.canvacolor = 4;
+                  }
+               }
+            }
+            else{
+            if(PlaYer > -24.42)
+            {
+               if (Input.GetKey(KeyCode.Space)){
+               if(color == 0)
+               {
+                  canva2.canvacolor = 0;
+               }
+               if(color == 1)
+               {
+                  canva2.canvacolor = 1;
+               }
+               if(color == 2)
+                  {
+                     canva2.canvacolor = 2;
+                  }
+                  if(color == 3)
+                  {
+                     canva2.canvacolor = 3;
+                  }
+                  if(color == 4)
+                  {
+                     canva2.canvacolor = 4;
+                  }
+               }
+            }
+         }
+         }
+        }
+   }
     void OnTriggerExit(Collider mud)
     {
       if(mud.CompareTag("Ice"))
@@ -118,6 +182,26 @@ public class Player : MonoBehaviour
     }
     private void OnCollisionEnter(Collision collision)
     {
+      if (collision.gameObject.CompareTag("Bdye"))
+      {
+         color = 1;
+      }
+      if (collision.gameObject.CompareTag("Wdye"))
+      {
+         color = 0;
+      }
+      if (collision.gameObject.CompareTag("Adye"))
+      {
+         color = 2;
+      }
+      if (collision.gameObject.CompareTag("Rdye"))
+      {
+         color = 3;
+      }
+      if (collision.gameObject.CompareTag("Gdye"))
+      {
+         color = 4;
+      }
         if (collision.gameObject.CompareTag("Exit"))
         {
             Player.Wins = Wins+1;
@@ -244,7 +328,7 @@ public class Player : MonoBehaviour
     {
       if(konamicheck.ksendplayer == true)
       {
-         gameObject.transform.position = new Vector3(30.6f,6.42f,-84.62f);
+         gameObject.transform.position = new Vector3(30.6f,6.42f,-85.93f);
          konamicheck.ksendplayer = false;
       }
       if(swapit == true)
@@ -374,6 +458,34 @@ public class Player : MonoBehaviour
       Player.PlaYer = transform.position.y;
       if(Pathcreate.pathdone == true){
          m_Rigidbody.constraints = RigidbodyConstraints.FreezeRotation;
+         if(konamicheck.kunami == true)
+         {
+            if (Input.GetKeyDown(KeyCode.D))
+            {
+               UnityEngine.Rigidbody rb;
+        rb = GetComponent<Rigidbody>();
+        rb.velocity = new Vector3(13.0f,0.0f,0.0f);
+            }
+            if (Input.GetKeyDown(KeyCode.A))
+            {
+               UnityEngine.Rigidbody rb;
+        rb = GetComponent<Rigidbody>();
+        rb.velocity = new Vector3(-13.0f,0.0f,0.0f);
+            }
+            if (Input.GetKeyDown(KeyCode.W))
+            {
+               UnityEngine.Rigidbody rb;
+        rb = GetComponent<Rigidbody>();
+        rb.velocity = new Vector3(0.0f,13.0f,0.0f);
+            }
+            if (Input.GetKeyDown(KeyCode.S))
+            {
+               UnityEngine.Rigidbody rb;
+        rb = GetComponent<Rigidbody>();
+        rb.velocity = new Vector3(0.0f,-13.0f,0.0f);
+            }
+         }
+         else{
          if (Input.GetKeyDown(KeyCode.D))
      {
       direction = 0;
@@ -590,6 +702,7 @@ public class Player : MonoBehaviour
                }
             }
      }
+         }
       }
       if(Player.inshop == true)
       {

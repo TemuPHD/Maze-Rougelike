@@ -28,7 +28,7 @@ public class Exitlocation : MonoBehaviour
     {
         if(konamicheck.kunami == true)
         {
-            gameObject.transform.position = new Vector3(35.73f,-15.7f,-84.59f);
+            gameObject.transform.position = new Vector3(35.73f,-15.7f,-85.93f);
         }
         Exitlocation.eXit = transform.position.x;
         Exitlocation.eYit = transform.position.y;
