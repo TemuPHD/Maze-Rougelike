@@ -514,6 +514,229 @@ public class Player : MonoBehaviour
                }
          }
          }
+            else
+            {
+               if(PlaXer < -19.01)
+         {
+            if(PlaYer > 14.972)
+            {
+               if (Input.GetKey(KeyCode.Space)){
+               if(color == 0)
+               {
+                  canva17.canvacolor = 0;
+               }
+               if(color == 1)
+               {
+                  canva17.canvacolor = 1;
+               }
+               if(color == 2)
+                  {
+                     canva17.canvacolor = 2;
+                  }
+                  if(color == 3)
+                  {
+                     canva17.canvacolor = 3;
+                  }
+                  if(color == 4)
+                  {
+                     canva17.canvacolor = 4;
+                  }
+               }
+            }
+            else{
+            if(PlaYer > 10.33)
+            {
+               if (Input.GetKey(KeyCode.Space)){
+               if(color == 0)
+               {
+                  canva18.canvacolor = 0;
+               }
+               if(color == 1)
+               {
+                  canva18.canvacolor = 1;
+               }
+               if(color == 2)
+                  {
+                     canva18.canvacolor = 2;
+                  }
+                  if(color == 3)
+                  {
+                     canva18.canvacolor = 3;
+                  }
+                  if(color == 4)
+                  {
+                     canva18.canvacolor = 4;
+                  }
+               }
+            }
+               else
+               {
+                  if(PlaYer > 5.72)
+            {
+               if (Input.GetKey(KeyCode.Space)){
+               if(color == 0)
+               {
+                  canva19.canvacolor = 0;
+               }
+               if(color == 1)
+               {
+                  canva19.canvacolor = 1;
+               }
+               if(color == 2)
+                  {
+                     canva19.canvacolor = 2;
+                  }
+                  if(color == 3)
+                  {
+                     canva19.canvacolor = 3;
+                  }
+                  if(color == 4)
+                  {
+                     canva19.canvacolor = 4;
+                  }
+               }
+            }
+                  else
+                  {
+                     if(PlaYer > 1.45)
+            {
+               if (Input.GetKey(KeyCode.Space)){
+               if(color == 0)
+               {
+                  canva20.canvacolor = 0;
+               }
+               if(color == 1)
+               {
+                  canva20.canvacolor = 1;
+               }
+               if(color == 2)
+                  {
+                     canva20.canvacolor = 2;
+                  }
+                  if(color == 3)
+                  {
+                     canva20.canvacolor = 3;
+                  }
+                  if(color == 4)
+                  {
+                     canva20.canvacolor = 4;
+                  }
+               }
+            }
+                     else
+                     {
+                        if(PlaYer > -3.05)
+            {
+               if (Input.GetKey(KeyCode.Space)){
+               if(color == 0)
+               {
+                  canva21.canvacolor = 0;
+               }
+               if(color == 1)
+               {
+                  canva21.canvacolor = 1;
+               }
+               if(color == 2)
+                  {
+                     canva21.canvacolor = 2;
+                  }
+                  if(color == 3)
+                  {
+                     canva21.canvacolor = 3;
+                  }
+                  if(color == 4)
+                  {
+                     canva21.canvacolor = 4;
+                  }
+               }
+            }
+                        else
+                        {
+                           if(PlaYer > -7.66)
+            {
+               if (Input.GetKey(KeyCode.Space)){
+               if(color == 0)
+               {
+                  canva22.canvacolor = 0;
+               }
+               if(color == 1)
+               {
+                  canva22.canvacolor = 1;
+               }
+               if(color == 2)
+                  {
+                     canva22.canvacolor = 2;
+                  }
+                  if(color == 3)
+                  {
+                     canva22.canvacolor = 3;
+                  }
+                  if(color == 4)
+                  {
+                     canva22.canvacolor = 4;
+                  }
+               }
+            }
+                           else
+                           {
+                              if(PlaYer > -12.177)
+            {
+               if (Input.GetKey(KeyCode.Space)){
+               if(color == 0)
+               {
+                  canva23.canvacolor = 0;
+               }
+               if(color == 1)
+               {
+                  canva23.canvacolor = 1;
+               }
+               if(color == 2)
+                  {
+                     canva23.canvacolor = 2;
+                  }
+                  if(color == 3)
+                  {
+                     canva23.canvacolor = 3;
+                  }
+                  if(color == 4)
+                  {
+                     canva23.canvacolor = 4;
+                  }
+               }
+            }
+                              else
+                              {
+                                 if (Input.GetKey(KeyCode.Space)){
+               if(color == 0)
+               {
+                  canva24.canvacolor = 0;
+               }
+               if(color == 1)
+               {
+                  canva24.canvacolor = 1;
+               }
+               if(color == 2)
+                  {
+                     canva24.canvacolor = 2;
+                  }
+                  if(color == 3)
+                  {
+                     canva24.canvacolor = 3;
+                  }
+                  if(color == 4)
+                  {
+                     canva24.canvacolor = 4;
+                  }
+               }
+                              }
+                           }
+                        }
+                     }
+                  }
+               }
+         }
+         }
+            }
          }
         }
    }
