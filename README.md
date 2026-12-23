@@ -6,4 +6,4 @@ that's probably how you should do it maybe there is a better way, but that shoul
 and see just how spaghetti-coded it is. I probably have some random references in the code names so if you catch them you are goated
 Hope you enjoyed reading my read me.
 Also I got a highscore of 32 with all banes active so try to beat that if you can
-https://itch.io/game/summary/5439232 <- For the game not code
+https://itch.io/game/summary/5439232 <- For the game if you wanna play it
