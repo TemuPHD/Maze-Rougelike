@@ -3,16 +3,17 @@
     {
       "type": "playerBuildTimingData",
       "msg": {
-        "build_event_id": "167cd62601500c140904b80702e5f5e5",
-        "build_player": 19948,
-        "preprocess_player": 97,
-        "produce_player_script_assemblies": 10080,
-        "build_scripts_dlls": 3680,
-        "postprocess_built_player": 4786,
+        "build_event_id": "d1e9bf3224ffabd43a224ade0561808d",
+        "build_player": 32680,
+        "preprocess_player": 34,
+        "produce_player_script_assemblies": 9186,
+        "build_scripts_dlls": 5777,
+        "writing_asset_files": 1873,
+        "postprocess_built_player": 4593,
         "node_summary_table": [
           {
             "name": "Csc",
-            "duration": 1438
+            "duration": 1258
           }
         ]
       },
