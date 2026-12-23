@@ -21,12 +21,14 @@ public class Player : MonoBehaviour
    public static float BestWins;
    public static float Gamblewins;
     public static float color = 1;
+    public static float Musiclevel = 0;
    private bool muddy = false;
    private bool icy = false;
    private bool disort = false;
    private bool burst = false;
    private bool burstsight = false;
    private bool burstsightprime = false;
+   private bool auido = false;
    private float direction = 10;
    private float yrot = 0;
    
@@ -2874,12 +2876,15 @@ public class Player : MonoBehaviour
       if (collision.gameObject.CompareTag("Musicstart"))
       {
          audioSource = GetComponent<AudioSource>();
+            auido = true;
+         if(Musiclevel > 1)
          audioSource.Play();
       }
       if (collision.gameObject.CompareTag("Musicstop"))
       {
          audioSource = GetComponent<AudioSource>();
          audioSource.Stop();
+         auido = false;
       }
       if (collision.gameObject.CompareTag("EmergencyB"))
       {
@@ -2940,6 +2945,28 @@ public class Player : MonoBehaviour
     }
     void Update()
     {
+      if(auido == true)
+      {
+         if(Player.Wins > 7)
+         {
+            Musiclevel = 2;
+         }
+         else
+         {
+            Musiclevel = 1;
+         }
+      }
+      else
+      {
+         Musiclevel = 0;
+      }
+      if(konamicheck.ksendplayer == false){
+      Rigidbody rb = GetComponent<Rigidbody>();
+if (rb.velocity.sqrMagnitude < 0.01f)
+         {
+            direction = 10;
+         }
+      }
       if(konamicheck.ksendplayer == true)
       {
          gameObject.transform.position = new Vector3(30.6f,6.42f,-85.93f);
@@ -3015,22 +3042,22 @@ public class Player : MonoBehaviour
       {
          if(burstsight == true)
          {
-            transform.eulerAngles = new Vector3(transform.localEulerAngles.x+70f, transform.localEulerAngles.y, transform.localEulerAngles.z+70f);
+            transform.Rotate(70,0,0,Space.World);
          }
          else{
          if(muddy == true)
          {
-            transform.eulerAngles = new Vector3(transform.localEulerAngles.x+2f, transform.localEulerAngles.y, transform.localEulerAngles.z+2f);
+            transform.Rotate(2,0,0,Space.World);
          }
          else
          {
             if(icy == true)
             {
-               transform.eulerAngles = new Vector3(transform.localEulerAngles.x+70f, transform.localEulerAngles.y, transform.localEulerAngles.z+70f);
+               transform.Rotate(70,0,0,Space.World);
             }
             else
             {
-               transform.eulerAngles = new Vector3(transform.localEulerAngles.x+7f, transform.localEulerAngles.y, transform.localEulerAngles.z+7f);
+               transform.Rotate(7,0,0,Space.World);
             }
          }
          }
@@ -3039,22 +3066,22 @@ public class Player : MonoBehaviour
       {
          if(burstsight == true)
          {
-            transform.eulerAngles = new Vector3(transform.localEulerAngles.x-70f, transform.localEulerAngles.y, transform.localEulerAngles.z-70f);
+            transform.Rotate(-70,0,0,Space.World);
          }
          else{
          if(muddy == true)
          {
-            transform.eulerAngles = new Vector3(transform.localEulerAngles.x-2f, transform.localEulerAngles.y, transform.localEulerAngles.z-2f);
+            transform.Rotate(-2,0,0,Space.World);
          }
          else
          {
             if(icy == true)
             {
-               transform.eulerAngles = new Vector3(transform.localEulerAngles.x-70f, transform.localEulerAngles.y, transform.localEulerAngles.z-70f);
+               transform.Rotate(-70,0,0,Space.World);
             }
             else
             {
-               transform.eulerAngles = new Vector3(transform.localEulerAngles.x-7f, transform.localEulerAngles.y, transform.localEulerAngles.x-7f);
+               transform.Rotate(-7,0,0,Space.World);
             }
          }
          }
