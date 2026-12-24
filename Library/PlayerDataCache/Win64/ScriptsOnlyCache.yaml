@@ -17,6 +17,8 @@ ScriptsOnlyBuild:
     - Crusher
     - Crushtime
     - DualCrusher
+    - Endisnighttrack
+    - EntranceMusic
     - Exitlocation
     - Gamblemode
     - Gamblemodeshow
@@ -52,6 +54,7 @@ ScriptsOnlyBuild:
     - arrowplaceB
     - arrowplaceM
     - arrowplaceT
+    - banetrack5
     - bigmashyspikeplate
     - burstaudio
     - canva
@@ -538,6 +541,7 @@ ScriptsOnlyBuild:
     - distortaudio
     - distortedmudaudio
     - fakewalls
+    - fullbasesong
     - funnyplace
     - funnyplace2
     - funnyplace3
@@ -546,6 +550,8 @@ ScriptsOnlyBuild:
     - funnyplace6
     - fyi
     - gambletext
+    - goofyahmusic
+    - halfwaybanes
     - hidesight
     - ice
     - iceaudio
@@ -559,6 +565,7 @@ ScriptsOnlyBuild:
     - movingwallverti
     - mudaudio
     - otherswapvertiblock
+    - pastdevscoresong
     - reverseclone
     - sdistortaudio
     - showlock
@@ -576,6 +583,7 @@ ScriptsOnlyBuild:
     - tokeeplonglive
     - topreventaspeedyinstadeath
     - topreventinstadeath
+    - trueentrancemazesong
     - vertiblockswap
     - wallchance
     - whenatthecrossroadsdontturnleft
@@ -1846,6 +1854,22 @@ ScriptsOnlyBuild:
       Script: {instanceID: 812168}
     - Class: 114
       Script: {instanceID: 812172}
+    - Class: 114
+      Script: {instanceID: 1099294}
+    - Class: 114
+      Script: {instanceID: 1144786}
+    - Class: 114
+      Script: {instanceID: 1156164}
+    - Class: 114
+      Script: {instanceID: 1190298}
+    - Class: 114
+      Script: {instanceID: 1190308}
+    - Class: 114
+      Script: {instanceID: 1190318}
+    - Class: 114
+      Script: {instanceID: 1190330}
+    - Class: 114
+      Script: {instanceID: 1247304}
     - Class: 115
       Script: {instanceID: 0}
     - Class: 128
@@ -6341,7 +6365,62 @@ ScriptsOnlyBuild:
     assemblyName: Assembly-CSharp
     namespaceName: 
     className: canva96G
+  - hash:
+      serializedVersion: 2
+      Hash: 6d5fcb035e4741d6b62d73d9e66cdf6d
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: rigidstop
+  - hash:
+      serializedVersion: 2
+      Hash: 77a6aebe982cdced1ada71419a1a300d
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: EntranceMusic
+  - hash:
+      serializedVersion: 2
+      Hash: f5ca95e6113cc0d23920ef0f27002571
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: trueentrancemazesong
+  - hash:
+      serializedVersion: 2
+      Hash: 34ffdff591e6a5f34ef8e333f9221452
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: banetrack5
+  - hash:
+      serializedVersion: 2
+      Hash: e249e2c55ab1b9de2bf1c0e692b0f143
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: halfwaybanes
+  - hash:
+      serializedVersion: 2
+      Hash: f0de657815ff2b1392321623301b39c2
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Endisnighttrack
+  - hash:
+      serializedVersion: 2
+      Hash: b16e9ba953051e9e8e9808bb28a151de
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: fullbasesong
+  - hash:
+      serializedVersion: 2
+      Hash: 7212f7e67bcf33ee8ab81d1f6d6e4679
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: pastdevscoresong
+  - hash:
+      serializedVersion: 2
+      Hash: 09b20a0f93071d9211f03f2795cbe992
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: goofyahmusic
   platform: 19
   scenePathNames:
   - Assets/Scenes/SampleScene.unity
-  playerPath: C:/Users/Khalid/Downloads/Labryinth of Escalating Troubles/Maze Rougelike.exe
+  playerPath: C:/Users/Khalid/Downloads/Labryinth of Escalating Troubles BattleTown
+    Update 1/Maze Rougelike.exe

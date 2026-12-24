@@ -15,6 +15,7 @@ public class Player : MonoBehaviour
    public static bool mudsound = false;
    public static bool dmudsound = false;
    public static bool burstnoise = false;
+      public static bool auido = false;
    public static float PlaXer;
    public static float PlaYer;
    public static float Wins;
@@ -28,7 +29,6 @@ public class Player : MonoBehaviour
    private bool burst = false;
    private bool burstsight = false;
    private bool burstsightprime = false;
-   private bool auido = false;
    private float direction = 10;
    private float yrot = 0;
    
@@ -2858,6 +2858,7 @@ public class Player : MonoBehaviour
          else{
          if(Player.Wins > Player.BestWins)
          {
+
             Player.BestWins = Player.Wins;
          }
          }
@@ -2871,6 +2872,13 @@ public class Player : MonoBehaviour
       }
       if (collision.gameObject.CompareTag("Leave"))
       {
+         if(Player.Wins > BestWins)
+         {
+            BestWins = Wins;
+              PlayerPrefs.SetFloat("metafile",Player.BestWins);
+  PlayerPrefs.Save();
+  BestWins=PlayerPrefs.GetFloat("metafile");
+         }
          Application.Quit();
       }
       if (collision.gameObject.CompareTag("Musicstart"))
@@ -2947,13 +2955,43 @@ public class Player : MonoBehaviour
     {
       if(auido == true)
       {
-         if(Player.Wins > 7)
+         if(Visiontrack.camlock == 2)
          {
+            Musiclevel = 0;
+         }
+         else{
+         if(Player.Wins > 1)
+         {
+            if(Player.Wins > 6)
+               {
+                  if(Player.Wins > 11)
+                  {
+                     if(Player.Wins > 16)
+                     {
+                        if(Player.Wins > 21)
+                        {
+                           if(Player.Wins > 32)
+                           {
+                              Musiclevel = 7;
+                           }
+                           Musiclevel = 6;
+                        }
+                        else
+                        Musiclevel = 5;
+                     }
+                     else
+                     Musiclevel = 4;
+                  }
+                  else
+                  Musiclevel = 3;
+               }
+               else
             Musiclevel = 2;
          }
          else
          {
             Musiclevel = 1;
+         }
          }
       }
       else
