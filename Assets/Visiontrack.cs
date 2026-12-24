@@ -14,6 +14,18 @@ public class Visiontrack : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        if(Player.INferno == true)
+        {
+            if(Player.swordtutorial == true)
+            {
+                gameObject.transform.position = new Vector3(389.9f,-242.1f,-45);
+            }
+            else
+            {
+                
+            }
+        }
+        else{
         if(Player.goingdown == true)
         {
             gameObject.transform.position = new Vector3(0,Player.PlaYer,-34);
@@ -47,5 +59,6 @@ public class Visiontrack : MonoBehaviour
                 }
         }
     }
+        }
     }
 }

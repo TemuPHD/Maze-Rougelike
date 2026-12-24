@@ -3560,11 +3560,11 @@ if (rb.velocity.sqrMagnitude < 0.01f)
       }
       if(INferno == true)
       {
-         if (Input.GetKey(KeyCode.LeftArrow))
+         if (Input.GetKeyDown(KeyCode.LeftArrow))
          {
             if(slashL == false)
             {
-               
+               slashL = true;
             }
          }
       }

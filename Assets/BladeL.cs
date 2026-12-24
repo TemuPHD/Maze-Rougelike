@@ -5,8 +5,9 @@ using UnityEngine;
 public class BladeL : MonoBehaviour
 {
     private bool startlock;
+    private bool timelock;
     private float startplayer;
-    private float fullplayer;
+    private float counter = 0;
     // Start is called before the first frame update
     void Start()
     {
@@ -16,28 +17,42 @@ public class BladeL : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        fullplayer = startplayer+Player.PlaYer;
             if(Player.slashL == true)
             {
                if(startlock == false)
             {
                 startlock = true;
-                startplayer = Player.PlaYer;
+                startplayer = Player.PlaXer;
                 gameObject.transform.position = new Vector3(Player.PlaXer,Player.PlaYer,Player.PlaZer);
             }
             else
             {
-                if(startplayer+fullplayer < startplayer+fullplayer - 1)
+                if(counter > 10)
                 {
+                    Debug.Log("Reset");
                     Player.slashL = false;
+                    counter = 0;
                 }
-                else
-                gameObject.transform.position = new Vector3(startplayer+fullplayer-0.1f,Player.PlaYer,Player.PlaZer);
+                else{
+                gameObject.transform.position = new Vector3(startplayer+(Player.PlaXer-startplayer)-(0.1f*counter),Player.PlaYer,Player.PlaZer);
+                if(timelock == false)
+                    {
+                        StartCoroutine(WaitForFunction(0.03f));
+                        timelock = true;
+                    }
+                }
             }
             }
         else
         {
+            gameObject.transform.position = new Vector3(-999,-999,-999);
             startlock = false;
         }
     }
+    IEnumerator WaitForFunction(float wait)
+{
+    yield return new WaitForSeconds(wait);
+  counter = counter +1;
+  timelock = false;
+}
 }
