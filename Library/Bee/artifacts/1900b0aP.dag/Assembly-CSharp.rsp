@@ -868,6 +868,7 @@
 "Assets/Player.cs"
 "Assets/reverseclone.cs"
 "Assets/rigidstop.cs"
+"Assets/SaveData.cs"
 "Assets/sdistortaudio.cs"
 "Assets/showlock.cs"
 "Assets/slipnslide.cs"

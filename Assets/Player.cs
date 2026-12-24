@@ -16,8 +16,13 @@ public class Player : MonoBehaviour
    public static bool dmudsound = false;
    public static bool burstnoise = false;
       public static bool auido = false;
+      public static bool goingdown = false;
+      public static bool INferno = false;
+      public static bool swordtutorial = false;
+      public static bool slashL = false;
    public static float PlaXer;
    public static float PlaYer;
+   public static float PlaZer;
    public static float Wins;
    public static float BestWins;
    public static float Gamblewins;
@@ -29,6 +34,7 @@ public class Player : MonoBehaviour
    private bool burst = false;
    private bool burstsight = false;
    private bool burstsightprime = false;
+   private bool WelcometoHell = false;
    private float direction = 10;
    private float yrot = 0;
    
@@ -40,6 +46,8 @@ public class Player : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
+        BestWins=PlayerPrefs.GetFloat("metafile");
+        Gamblewins=PlayerPrefs.GetFloat("metafileG");
       m_Rigidbody = GetComponent<Rigidbody>();
         m_Rigidbody.constraints = 
             RigidbodyConstraints.FreezePosition | 
@@ -67,6 +75,10 @@ public class Player : MonoBehaviour
         {
         BlindMe = true;
         }
+      if (mud.CompareTag("Decent"))
+      {
+         goingdown = true;
+      }
     }
  
     private void OnTriggerStay(Collider draw)
@@ -2747,6 +2759,10 @@ public class Player : MonoBehaviour
    }
     void OnTriggerExit(Collider mud)
     {
+      if (mud.CompareTag("Decent"))
+      {
+         goingdown = false;
+      }
       if(mud.CompareTag("Ice"))
         {
         icy = false;
@@ -2798,6 +2814,19 @@ public class Player : MonoBehaviour
     }
     private void OnCollisionEnter(Collision collision)
     {
+      if (collision.gameObject.CompareTag("Entrancetothenether"))
+      {
+         INferno = true;
+         if(WelcometoHell == false)
+         {
+            swordtutorial = true;
+            gameObject.transform.position = new Vector3(390.89f,-241.69f,-40.4f);
+         }
+         else
+         {
+            
+         }
+      }
       if (collision.gameObject.CompareTag("Bdye"))
       {
          color = 1;
@@ -2853,12 +2882,15 @@ public class Player : MonoBehaviour
           if(Player.Wins > Player.Gamblewins)
             {
                Player.Gamblewins = Player.Wins;
+               PlayerPrefs.SetFloat("metafileG",Player.Gamblewins);
+  PlayerPrefs.Save();
             }  
          }
          else{
          if(Player.Wins > Player.BestWins)
          {
-
+            PlayerPrefs.SetFloat("metafile",Player.BestWins);
+  PlayerPrefs.Save();
             Player.BestWins = Player.Wins;
          }
          }
@@ -2872,12 +2904,21 @@ public class Player : MonoBehaviour
       }
       if (collision.gameObject.CompareTag("Leave"))
       {
+         if(Gamblemode.LETSGOGAMBLING == true)
+         {
+          if(Player.Wins > Gamblewins)
+            {
+               PlayerPrefs.SetFloat("metafileG",Player.Gamblewins);
+  PlayerPrefs.Save();
+            }  
+         }
+         else{
          if(Player.Wins > BestWins)
          {
             BestWins = Wins;
               PlayerPrefs.SetFloat("metafile",Player.BestWins);
   PlayerPrefs.Save();
-  BestWins=PlayerPrefs.GetFloat("metafile");
+         }
          }
          Application.Quit();
       }
@@ -2955,6 +2996,11 @@ public class Player : MonoBehaviour
     {
       if(auido == true)
       {
+         if(goingdown == true)
+         {
+            Musiclevel =-0.6f;
+         }
+         else{
          if(Visiontrack.camlock == 2)
          {
             Musiclevel = 0;
@@ -2991,6 +3037,7 @@ public class Player : MonoBehaviour
          else
          {
             Musiclevel = 1;
+         }
          }
          }
       }
@@ -3135,6 +3182,7 @@ if (rb.velocity.sqrMagnitude < 0.01f)
       }
       Player.PlaXer = transform.position.x;
       Player.PlaYer = transform.position.y;
+      Player.PlaZer = transform.position.z;
       if(Pathcreate.pathdone == true){
          m_Rigidbody.constraints = RigidbodyConstraints.FreezeRotation;
          if(konamicheck.kunami == true)
@@ -3510,6 +3558,25 @@ if (rb.velocity.sqrMagnitude < 0.01f)
             audioSource.Stop();
             Player.gameovermusic = true;
       }
+      if(INferno == true)
+      {
+         if (Input.GetKey(KeyCode.LeftArrow))
+         {
+            if(slashL == false)
+            {
+               
+            }
+         }
+      }
+      if(swordtutorial == true)
+      {
+         gameObject.transform.position = new Vector3(390.89f,-241.69f,-40.4f);
+      }
+      //DEV STUFF REMOVE FOR BUILDS
+      PlayerPrefs.SetFloat("metafile",0);
+  PlayerPrefs.Save();
+  PlayerPrefs.SetFloat("metafileG",0);
+  PlayerPrefs.Save();
     }
    IEnumerator WaitForFunction(float wait)
 {

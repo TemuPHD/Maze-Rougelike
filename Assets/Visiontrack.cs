@@ -14,6 +14,12 @@ public class Visiontrack : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        if(Player.goingdown == true)
+        {
+            gameObject.transform.position = new Vector3(0,Player.PlaYer,-34);
+            Visiontrack.camlock = 0;
+        }
+        else{
         if(konamicheck.kunami == true)
         {
             gameObject.transform.position = new Vector3(0,1,-126f);
@@ -40,5 +46,6 @@ public class Visiontrack : MonoBehaviour
                     gameObject.transform.position = new Vector3(0,1,-59);
                 }
         }
+    }
     }
 }
