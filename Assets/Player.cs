@@ -19,6 +19,7 @@ public class Player : MonoBehaviour
       public static bool goingdown = false;
       public static bool INferno = false;
       public static bool swordtutorial = false;
+         public static bool WelcometoHell = false;
       public static bool slashL = false;
    public static float PlaXer;
    public static float PlaYer;
@@ -34,7 +35,6 @@ public class Player : MonoBehaviour
    private bool burst = false;
    private bool burstsight = false;
    private bool burstsightprime = false;
-   private bool WelcometoHell = false;
    private float direction = 10;
    private float yrot = 0;
    
