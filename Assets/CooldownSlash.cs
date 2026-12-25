@@ -19,7 +19,7 @@ public class CooldownSlash : MonoBehaviour
         if(CooldownSlash.Slashreset == true)
         {
             if(nodoubletrucies == false){
-            StartCoroutine(WaitForFunction(0.05f));
+            StartCoroutine(WaitForFunction(0.5f));
             nodoubletrucies = true;
             }
         }
