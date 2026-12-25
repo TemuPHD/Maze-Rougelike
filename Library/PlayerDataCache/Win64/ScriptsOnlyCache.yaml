@@ -4,6 +4,10 @@ ScriptsOnlyBuild:
     - Alessstationarycrusher
     - Anchorlocation
     - Anchorlocation2
+    - BlaDe
+    - BladeL
+    - BladeR
+    - BladeU
     - Blind
     - Blindplace
     - Blindplace2
@@ -14,6 +18,7 @@ ScriptsOnlyBuild:
     - Clonemean
     - ComplexI
     - ComplexII
+    - CooldownSlash
     - Crusher
     - Crushtime
     - DualCrusher
@@ -22,6 +27,11 @@ ScriptsOnlyBuild:
     - Exitlocation
     - Gamblemode
     - Gamblemodeshow
+    - HandeD
+    - HandeL
+    - HandeR
+    - HandeU
+    - Hellgate
     - Iceplace2
     - Iceplace3
     - Iceplace4
@@ -564,6 +574,7 @@ ScriptsOnlyBuild:
     - movingwalls
     - movingwallverti
     - mudaudio
+    - ominousdeeper
     - otherswapvertiblock
     - pastdevscoresong
     - reverseclone
@@ -1870,6 +1881,28 @@ ScriptsOnlyBuild:
       Script: {instanceID: 1190330}
     - Class: 114
       Script: {instanceID: 1247304}
+    - Class: 114
+      Script: {instanceID: 1418522}
+    - Class: 114
+      Script: {instanceID: 1487438}
+    - Class: 114
+      Script: {instanceID: 1499032}
+    - Class: 114
+      Script: {instanceID: 1870106}
+    - Class: 114
+      Script: {instanceID: 1928108}
+    - Class: 114
+      Script: {instanceID: 1997716}
+    - Class: 114
+      Script: {instanceID: 2009314}
+    - Class: 114
+      Script: {instanceID: 2044158}
+    - Class: 114
+      Script: {instanceID: 2044166}
+    - Class: 114
+      Script: {instanceID: 2067416}
+    - Class: 114
+      Script: {instanceID: 2067424}
     - Class: 115
       Script: {instanceID: 0}
     - Class: 128
@@ -6419,8 +6452,79 @@ ScriptsOnlyBuild:
     assemblyName: Assembly-CSharp
     namespaceName: 
     className: goofyahmusic
+  - hash:
+      serializedVersion: 2
+      Hash: 351f275515398e10986dfe5b3946f666
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: NewBehaviourScript
+  - hash:
+      serializedVersion: 2
+      Hash: 60318354cdae2cc100ee68b1edcb3d23
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: ominousdeeper
+  - hash:
+      serializedVersion: 2
+      Hash: 30f8ebaa781fd93a635535d33d072c8c
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: BladeL
+  - hash:
+      serializedVersion: 2
+      Hash: 5cb71398674319c6e6af4333ed689f6f
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Hellgate
+  - hash:
+      serializedVersion: 2
+      Hash: 8fc4439ae0e083994027bb59cbfcb2b6
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: HandeL
+  - hash:
+      serializedVersion: 2
+      Hash: 4d38eca060c10150cfe04931357d4884
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: CooldownSlash
+  - hash:
+      serializedVersion: 2
+      Hash: e38b573d45f441f7f941287cfacc71ea
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: BladeR
+  - hash:
+      serializedVersion: 2
+      Hash: 8b24f21c9d320b0db91ccba082d83a4c
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: HandeR
+  - hash:
+      serializedVersion: 2
+      Hash: 077a547a38437386aef51b65ac46be25
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: BladeU
+  - hash:
+      serializedVersion: 2
+      Hash: bc423e2fa9391144a7302866856315ac
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: HandeU
+  - hash:
+      serializedVersion: 2
+      Hash: dc22bac8a086275d0d8207126256b035
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: BlaDe
+  - hash:
+      serializedVersion: 2
+      Hash: 49e6c0bf3bbef57ca3b913fe1786bd8e
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: HandeD
   platform: 19
   scenePathNames:
   - Assets/Scenes/SampleScene.unity
-  playerPath: C:/Users/Khalid/Downloads/Labryinth of Escalating Troubles BattleTown
-    Update 1/Maze Rougelike.exe
+  playerPath: C:/Users/Khalid/Downloads/LoET BattleTown2/Maze Rougelike.exe

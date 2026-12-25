@@ -2929,8 +2929,6 @@ public class Player : MonoBehaviour
       {
          audioSource = GetComponent<AudioSource>();
             auido = true;
-         if(Musiclevel > 1)
-         audioSource.Play();
       }
       if (collision.gameObject.CompareTag("Musicstop"))
       {
@@ -3601,10 +3599,10 @@ if (rb.velocity.sqrMagnitude < 0.01f)
          gameObject.transform.position = new Vector3(390.89f,-241.69f,-40.4f);
       }
       //DEV STUFF REMOVE FOR BUILDS
-      //PlayerPrefs.SetFloat("metafile",0);
-  //PlayerPrefs.Save();
- // PlayerPrefs.SetFloat("metafileG",0);
- // PlayerPrefs.Save();
+      PlayerPrefs.SetFloat("metafile",0);
+  PlayerPrefs.Save();
+  PlayerPrefs.SetFloat("metafileG",0);
+ PlayerPrefs.Save();
   
   //BattleTownReview Help stuff Remove post battletown
    if (Input.GetKeyDown(KeyCode.H))

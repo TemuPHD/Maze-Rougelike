@@ -4,6 +4,10 @@ ScriptsOnlyBuild:
     - Alessstationarycrusher
     - Anchorlocation
     - Anchorlocation2
+    - BlaDe
+    - BladeL
+    - BladeR
+    - BladeU
     - Blind
     - Blindplace
     - Blindplace2
@@ -14,12 +18,20 @@ ScriptsOnlyBuild:
     - Clonemean
     - ComplexI
     - ComplexII
+    - CooldownSlash
     - Crusher
     - Crushtime
     - DualCrusher
+    - Endisnighttrack
+    - EntranceMusic
     - Exitlocation
     - Gamblemode
     - Gamblemodeshow
+    - HandeD
+    - HandeL
+    - HandeR
+    - HandeU
+    - Hellgate
     - Iceplace2
     - Iceplace3
     - Iceplace4
@@ -52,6 +64,7 @@ ScriptsOnlyBuild:
     - arrowplaceB
     - arrowplaceM
     - arrowplaceT
+    - banetrack5
     - bigmashyspikeplate
     - burstaudio
     - canva
@@ -538,6 +551,7 @@ ScriptsOnlyBuild:
     - distortaudio
     - distortedmudaudio
     - fakewalls
+    - fullbasesong
     - funnyplace
     - funnyplace2
     - funnyplace3
@@ -546,6 +560,8 @@ ScriptsOnlyBuild:
     - funnyplace6
     - fyi
     - gambletext
+    - goofyahmusic
+    - halfwaybanes
     - hidesight
     - ice
     - iceaudio
@@ -558,7 +574,9 @@ ScriptsOnlyBuild:
     - movingwalls
     - movingwallverti
     - mudaudio
+    - ominousdeeper
     - otherswapvertiblock
+    - pastdevscoresong
     - reverseclone
     - sdistortaudio
     - showlock
@@ -576,6 +594,7 @@ ScriptsOnlyBuild:
     - tokeeplonglive
     - topreventaspeedyinstadeath
     - topreventinstadeath
+    - trueentrancemazesong
     - vertiblockswap
     - wallchance
     - whenatthecrossroadsdontturnleft
@@ -1846,6 +1865,44 @@ ScriptsOnlyBuild:
       Script: {instanceID: 812168}
     - Class: 114
       Script: {instanceID: 812172}
+    - Class: 114
+      Script: {instanceID: 1099294}
+    - Class: 114
+      Script: {instanceID: 1144786}
+    - Class: 114
+      Script: {instanceID: 1156164}
+    - Class: 114
+      Script: {instanceID: 1190298}
+    - Class: 114
+      Script: {instanceID: 1190308}
+    - Class: 114
+      Script: {instanceID: 1190318}
+    - Class: 114
+      Script: {instanceID: 1190330}
+    - Class: 114
+      Script: {instanceID: 1247304}
+    - Class: 114
+      Script: {instanceID: 1418522}
+    - Class: 114
+      Script: {instanceID: 1487438}
+    - Class: 114
+      Script: {instanceID: 1499032}
+    - Class: 114
+      Script: {instanceID: 1870106}
+    - Class: 114
+      Script: {instanceID: 1928108}
+    - Class: 114
+      Script: {instanceID: 1997716}
+    - Class: 114
+      Script: {instanceID: 2009314}
+    - Class: 114
+      Script: {instanceID: 2044158}
+    - Class: 114
+      Script: {instanceID: 2044166}
+    - Class: 114
+      Script: {instanceID: 2067416}
+    - Class: 114
+      Script: {instanceID: 2067424}
     - Class: 115
       Script: {instanceID: 0}
     - Class: 128
@@ -6341,7 +6398,133 @@ ScriptsOnlyBuild:
     assemblyName: Assembly-CSharp
     namespaceName: 
     className: canva96G
+  - hash:
+      serializedVersion: 2
+      Hash: 6d5fcb035e4741d6b62d73d9e66cdf6d
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: rigidstop
+  - hash:
+      serializedVersion: 2
+      Hash: 77a6aebe982cdced1ada71419a1a300d
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: EntranceMusic
+  - hash:
+      serializedVersion: 2
+      Hash: f5ca95e6113cc0d23920ef0f27002571
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: trueentrancemazesong
+  - hash:
+      serializedVersion: 2
+      Hash: 34ffdff591e6a5f34ef8e333f9221452
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: banetrack5
+  - hash:
+      serializedVersion: 2
+      Hash: e249e2c55ab1b9de2bf1c0e692b0f143
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: halfwaybanes
+  - hash:
+      serializedVersion: 2
+      Hash: f0de657815ff2b1392321623301b39c2
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Endisnighttrack
+  - hash:
+      serializedVersion: 2
+      Hash: b16e9ba953051e9e8e9808bb28a151de
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: fullbasesong
+  - hash:
+      serializedVersion: 2
+      Hash: 7212f7e67bcf33ee8ab81d1f6d6e4679
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: pastdevscoresong
+  - hash:
+      serializedVersion: 2
+      Hash: 09b20a0f93071d9211f03f2795cbe992
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: goofyahmusic
+  - hash:
+      serializedVersion: 2
+      Hash: 351f275515398e10986dfe5b3946f666
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: NewBehaviourScript
+  - hash:
+      serializedVersion: 2
+      Hash: 60318354cdae2cc100ee68b1edcb3d23
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: ominousdeeper
+  - hash:
+      serializedVersion: 2
+      Hash: 30f8ebaa781fd93a635535d33d072c8c
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: BladeL
+  - hash:
+      serializedVersion: 2
+      Hash: 5cb71398674319c6e6af4333ed689f6f
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Hellgate
+  - hash:
+      serializedVersion: 2
+      Hash: 8fc4439ae0e083994027bb59cbfcb2b6
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: HandeL
+  - hash:
+      serializedVersion: 2
+      Hash: 4d38eca060c10150cfe04931357d4884
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: CooldownSlash
+  - hash:
+      serializedVersion: 2
+      Hash: e38b573d45f441f7f941287cfacc71ea
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: BladeR
+  - hash:
+      serializedVersion: 2
+      Hash: 8b24f21c9d320b0db91ccba082d83a4c
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: HandeR
+  - hash:
+      serializedVersion: 2
+      Hash: 077a547a38437386aef51b65ac46be25
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: BladeU
+  - hash:
+      serializedVersion: 2
+      Hash: bc423e2fa9391144a7302866856315ac
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: HandeU
+  - hash:
+      serializedVersion: 2
+      Hash: dc22bac8a086275d0d8207126256b035
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: BlaDe
+  - hash:
+      serializedVersion: 2
+      Hash: 49e6c0bf3bbef57ca3b913fe1786bd8e
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: HandeD
   platform: 20
   scenePathNames:
   - Assets/Scenes/SampleScene.unity
-  playerPath: C:/Users/Khalid/Downloads/LET Browser time
+  playerPath: C:/Users/Khalid/Downloads/newbrowser
