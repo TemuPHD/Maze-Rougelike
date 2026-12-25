@@ -23,6 +23,12 @@ public class ArrowDpieces : MonoBehaviour
             {
                 if (TutorialbreakU.Plank3destroyed == true)
                 {
+                    if(TutorialbreakD.Plank4destroyed == true)
+                    {
+                        gameObject.transform.position = new Vector3(gameObject.transform.position.x,gameObject.transform.position.y-0.1f,-40.4f);
+                       transform.Rotate(0,0,30f * Time.deltaTime);
+                    }
+                    else
                     gameObject.transform.position = new Vector3(gameObject.transform.position.x,-242.89f,gameObject.transform.position.z);
                 }
                 else

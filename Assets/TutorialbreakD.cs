@@ -11,9 +11,9 @@ public class TutorialbreakD : MonoBehaviour
     {
         
     }
-void OnTriggerEnter(Collider planks)
+void OnTriggerEnter(Collider planksD)
     {
-      if (planks.CompareTag("Blade"))
+      if (planksD.CompareTag("Blade"))
         {
             Plank4destroyed = true;
             audioSource = GetComponent<AudioSource>();
@@ -31,27 +31,27 @@ void OnTriggerEnter(Collider planks)
                 {
                     if(TutorialbreakD.Plank4destroyed == true)
                     {
-                        gameObject.transform.position = new Vector3(390.954f,gameObject.transform.position.y-0.5f,-40.4f);
-                        transform.Rotate(0,0,30f * Time.deltaTime);
+                        gameObject.transform.position = new Vector3(390.954f,gameObject.transform.position.y-1f,-40.4f);
+                       transform.Rotate(0,0,50f * Time.deltaTime);
                     }
                     else
                     {
-                        gameObject.transform.position = new Vector3(390.954f,-240.909f,-40.4f);
+                        gameObject.transform.position = new Vector3(390.954f,-242.46f,-40.4f);
                     }
                 }
                 else
                 {
-                    gameObject.transform.position = new Vector3(-330.6f,-6996.42f,-1285.93f);
+                    gameObject.transform.position = new Vector3(-330.6f,-69996.42f,-1285.93f);
                 }
             }
             else
             {
-                gameObject.transform.position = new Vector3(-330.6f,-6996.42f,-1285.93f);
+                gameObject.transform.position = new Vector3(-330.6f,-69996.42f,-1285.93f);
             }
         }
         else
         {
-            gameObject.transform.position = new Vector3(-330.6f,-6996.42f,-1285.93f);
+            gameObject.transform.position = new Vector3(-330.6f,-69996.42f,-1285.93f);
         }
     }
 }

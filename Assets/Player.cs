@@ -40,6 +40,7 @@ public class Player : MonoBehaviour
    private bool burstsightprime = false;
    private float direction = 10;
    private float yrot = 0;
+   private float hellchecker = 0;
    
    public Vector3 Randomcell(int width, int height)
    {
@@ -49,6 +50,11 @@ public class Player : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
+      hellchecker=PlayerPrefs.GetFloat("Hellopened");
+      if(hellchecker == 1)
+      {
+         WelcometoHell = true;
+      }
         BestWins=PlayerPrefs.GetFloat("metafile");
         Gamblewins=PlayerPrefs.GetFloat("metafileG");
       m_Rigidbody = GetComponent<Rigidbody>();
@@ -3598,11 +3604,27 @@ if (rb.velocity.sqrMagnitude < 0.01f)
       {
          gameObject.transform.position = new Vector3(390.89f,-241.69f,-40.4f);
       }
+      if(funnyfalleffect.Tutorialdone == true)
+      {
+         swordtutorial = false;
+         PlayerPrefs.SetFloat("Hellopened",1);
+  PlayerPrefs.Save();
+      }
+      if(INferno == true)
+      {
+         RenderSettings.skybox.SetColor("_SkyTint",new Color(1,0.3,0.1));
+      }
+      else
+      {
+         RenderSettings.skybox.SetColor("_SkyTint",new Color(0,0,0.1));
+      }
       //DEV STUFF REMOVE FOR BUILDS
       PlayerPrefs.SetFloat("metafile",0);
   PlayerPrefs.Save();
   PlayerPrefs.SetFloat("metafileG",0);
  PlayerPrefs.Save();
+ PlayerPrefs.SetFloat("Hellopened",0);
+  PlayerPrefs.Save();
   
   //BattleTownReview Help stuff Remove post battletown
    if (Input.GetKeyDown(KeyCode.H))

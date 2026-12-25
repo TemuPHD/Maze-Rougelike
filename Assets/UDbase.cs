@@ -17,6 +17,12 @@ public class UDbase : MonoBehaviour
         {
             if(TutorialbreakR.Plank2destroyed == true)
             {
+                if(TutorialbreakD.Plank4destroyed == true)
+                {
+                    gameObject.transform.position = new Vector3(393.63f,gameObject.transform.position.y-0.1f,gameObject.transform.position.z);
+                       transform.Rotate(0,0,30f * Time.deltaTime);
+                }
+                else
                 gameObject.transform.position = new Vector3(393.63f,-241.79f,gameObject.transform.position.z);
             }
         }
