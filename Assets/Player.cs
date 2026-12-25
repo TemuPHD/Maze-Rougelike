@@ -15,12 +15,15 @@ public class Player : MonoBehaviour
    public static bool mudsound = false;
    public static bool dmudsound = false;
    public static bool burstnoise = false;
-      public static bool auido = false;
+      public static bool auido = true;
       public static bool goingdown = false;
       public static bool INferno = false;
       public static bool swordtutorial = false;
          public static bool WelcometoHell = false;
       public static bool slashL = false;
+      public static bool slashR = false;
+      public static bool slashU = false;
+      public static bool slashD = false;
    public static float PlaXer;
    public static float PlaYer;
    public static float PlaZer;
@@ -2817,15 +2820,15 @@ public class Player : MonoBehaviour
       if (collision.gameObject.CompareTag("Entrancetothenether"))
       {
          INferno = true;
-         if(WelcometoHell == false)
-         {
+         //if(WelcometoHell == false)
+        // {
             swordtutorial = true;
             gameObject.transform.position = new Vector3(390.89f,-241.69f,-40.4f);
-         }
-         else
-         {
+        // }
+        // else
+        // {
             
-         }
+        // }
       }
       if (collision.gameObject.CompareTag("Bdye"))
       {
@@ -3562,9 +3565,34 @@ if (rb.velocity.sqrMagnitude < 0.01f)
       {
          if (Input.GetKeyDown(KeyCode.LeftArrow))
          {
-            if(slashL == false)
+            if(CooldownSlash.cooldown == false)
             {
                slashL = true;
+               CooldownSlash.cooldown = true;
+            }
+         }
+         if (Input.GetKeyDown(KeyCode.RightArrow))
+         {
+            if(CooldownSlash.cooldown == false)
+            {
+               slashR = true;
+               CooldownSlash.cooldown = true;
+            }
+         }
+         if (Input.GetKeyDown(KeyCode.UpArrow))
+         {
+            if(CooldownSlash.cooldown == false)
+            {
+               slashU = true;
+               CooldownSlash.cooldown = true;
+            }
+         }
+         if (Input.GetKeyDown(KeyCode.DownArrow))
+         {
+            if(CooldownSlash.cooldown == false)
+            {
+               slashD = true;
+               CooldownSlash.cooldown = true;
             }
          }
       }
@@ -3573,11 +3601,18 @@ if (rb.velocity.sqrMagnitude < 0.01f)
          gameObject.transform.position = new Vector3(390.89f,-241.69f,-40.4f);
       }
       //DEV STUFF REMOVE FOR BUILDS
-      PlayerPrefs.SetFloat("metafile",0);
-  PlayerPrefs.Save();
-  PlayerPrefs.SetFloat("metafileG",0);
-  PlayerPrefs.Save();
+      //PlayerPrefs.SetFloat("metafile",0);
+  //PlayerPrefs.Save();
+ // PlayerPrefs.SetFloat("metafileG",0);
+ // PlayerPrefs.Save();
+  
+  //BattleTownReview Help stuff Remove post battletown
+   if (Input.GetKeyDown(KeyCode.H))
+      {
+         WelcometoHell = true;
+      }
     }
+    //Also note to self re-enable the skipping of tutorial if already completed postbattle town
    IEnumerator WaitForFunction(float wait)
 {
     yield return new WaitForSeconds(wait);

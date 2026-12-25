@@ -29,27 +29,27 @@ public class Hellgate : MonoBehaviour
                             }
                             else
                             {
-                                gameObject.transform.position = new Vector3(-2.58f,-5.5f,-19);
+                                gameObject.transform.position = new Vector3(-2.58f,-4.5f,-19);
                             }
                         }
                         else
                         {
-                            gameObject.transform.position = new Vector3(-2.58f,-5.5f,-19);
+                            gameObject.transform.position = new Vector3(-2.58f,-4.5f,-19);
                         }
                     }
                     else
                     {
-                        gameObject.transform.position = new Vector3(-2.58f,-5.5f,-19);
+                        gameObject.transform.position = new Vector3(-2.58f,-4.5f,-19);
                     }
                 }
                 else
                 {
-                    gameObject.transform.position = new Vector3(-2.58f,-5.5f,-19);
+                    gameObject.transform.position = new Vector3(-2.58f,-4.5f,-19);
                 }
             }
             else
             {
-                gameObject.transform.position = new Vector3(-2.58f,-5.5f,-19);
+                gameObject.transform.position = new Vector3(-2.58f,-4.5f,-19);
             }
         }
         else

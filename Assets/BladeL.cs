@@ -29,8 +29,8 @@ public class BladeL : MonoBehaviour
             {
                 if(counter > 10)
                 {
-                    Debug.Log("Reset");
                     Player.slashL = false;
+                    CooldownSlash.Slashreset = true;
                     counter = 0;
                 }
                 else{
