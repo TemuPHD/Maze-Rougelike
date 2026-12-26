@@ -22,7 +22,10 @@ public class Visiontrack : MonoBehaviour
             }
             else
             {
-                
+                if(Player.Infernalmazegen = true)
+                {
+                    gameObject.transform.position = new Vector3(6,-134,41);
+                }
             }
         }
         else{
