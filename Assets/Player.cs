@@ -24,6 +24,7 @@ public class Player : MonoBehaviour
       public static bool slashR = false;
       public static bool slashU = false;
       public static bool slashD = false;
+      public static bool Infernalmazegen = false;
    public static float PlaXer;
    public static float PlaYer;
    public static float PlaZer;
@@ -50,6 +51,7 @@ public class Player : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
+      RenderSettings.skybox.SetColor("_SkyTint",new Color(0,0,0,0));
       hellchecker=PlayerPrefs.GetFloat("Hellopened");
       if(hellchecker == 1)
       {
@@ -86,6 +88,7 @@ public class Player : MonoBehaviour
         }
       if (mud.CompareTag("Decent"))
       {
+         RenderSettings.skybox.SetColor("_SkyTint",Color.red);
          goingdown = true;
       }
     }
@@ -2833,7 +2836,7 @@ public class Player : MonoBehaviour
         // }
         // else
         // {
-            
+         //   Infernalmazegen = true;
         // }
       }
       if (collision.gameObject.CompareTag("Bdye"))
@@ -3609,14 +3612,15 @@ if (rb.velocity.sqrMagnitude < 0.01f)
          swordtutorial = false;
          PlayerPrefs.SetFloat("Hellopened",1);
   PlayerPrefs.Save();
+         Infernalmazegen = true;
       }
       if(INferno == true)
       {
-         RenderSettings.skybox.SetColor("_SkyTint",new Color(1,0.3,0.1));
+         RenderSettings.skybox.SetColor("_SkyTint",Color.red);
       }
       else
       {
-         RenderSettings.skybox.SetColor("_SkyTint",new Color(0,0,0.1));
+         RenderSettings.skybox.SetColor("_SkyTint",new Color(0,0,0.1f,0.1f));
       }
       //DEV STUFF REMOVE FOR BUILDS
       PlayerPrefs.SetFloat("metafile",0);
