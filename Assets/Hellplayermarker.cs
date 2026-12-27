@@ -26,6 +26,8 @@ public class Hellplayermarker : MonoBehaviour
         {
             Debug.Log("Doyoumove?");
             gameObject.transform.position = Randomcell(8,6);
+                        Player.becausetheotherjustwontfuckingwork = false;
+                        hellmazewalls.checkittime = true;
         }
         if(Hellpathcreate.generated == true)
         {
@@ -36,9 +38,5 @@ public class Hellplayermarker : MonoBehaviour
             Hellpathcreate.atPlayerx = false;
             Hellpathcreate.generated = false;
         }
-        if (Input.GetKeyDown(KeyCode.DownArrow))
-         {
-            gameObject.transform.position = Randomcell(8,6);
-         }
     }
 }

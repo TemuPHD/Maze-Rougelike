@@ -26,7 +26,6 @@ public class funnyfalleffect : MonoBehaviour
             if(triponce == false){
             Tutorialdone = true;
             triponce = true;
-            Debug.Log("goingmorethanonce?");
             }
         }
     }

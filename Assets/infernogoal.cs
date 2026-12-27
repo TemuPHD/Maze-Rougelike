@@ -33,9 +33,8 @@ public class infernogoal : MonoBehaviour
         exity = transform.position.y;
         if(Player.becausetheotherjustwontfuckingwork == true)
         {
-            Debug.Log("mazegenendgetsplaced");
             gameObject.transform.position = Randomcell(8,6);
-            Player.becausetheotherjustwontfuckingwork = false;
+
         }
     }
 }

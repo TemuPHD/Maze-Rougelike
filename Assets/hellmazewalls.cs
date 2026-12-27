@@ -34,7 +34,6 @@ public class hellmazewalls : MonoBehaviour
                 toggle = Random.Range(0,2);
                 randomlock = true;
             }
-            checkittime = true;
         }
         else
         {
@@ -46,7 +45,7 @@ public class hellmazewalls : MonoBehaviour
             }
             if(toggle == 1)
             {
-                gameObject.transform.position = new Vector3(gameObject.transform.position.x,gameObject.transform.position.y,0.4077988f);
+                gameObject.transform.position = new Vector3(gameObject.transform.position.x,gameObject.transform.position.y,71.03f);
             }
     }
 }
