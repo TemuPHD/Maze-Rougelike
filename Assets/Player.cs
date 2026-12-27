@@ -3622,6 +3622,11 @@ if (rb.velocity.sqrMagnitude < 0.01f)
       {
          RenderSettings.skybox.SetColor("_SkyTint",new Color(0,0,0.1f,0.1f));
       }
+      if(Hellpathcreate.generated == true)
+      {
+         gameObject.transform.position = new Vector3(Hellplayermarker.heldX,Hellplayermarker.heldY,71.03f);
+         Hellpathcreate.generated = false;
+      }
       //DEV STUFF REMOVE FOR BUILDS
       PlayerPrefs.SetFloat("metafile",0);
   PlayerPrefs.Save();

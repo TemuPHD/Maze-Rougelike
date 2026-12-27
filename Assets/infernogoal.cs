@@ -4,6 +4,8 @@ using UnityEngine;
 
 public class infernogoal : MonoBehaviour
 {
+    public static float exitx;
+    public static float exity;
     public Vector3 Randomcell(int width, int height)
    {
       //var r = new Random();
@@ -25,8 +27,11 @@ public class infernogoal : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        exitx = transform.position.x;
+        exity = transform.position.y;
         if(Player.Infernalmazegen == true)
         {
+            Debug.Log("mazegenendgetsplaced");
             gameObject.transform.position = Randomcell(8,6);
         }
     }

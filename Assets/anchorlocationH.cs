@@ -4,6 +4,8 @@ using UnityEngine;
 
 public class anchorlocationH : MonoBehaviour
 {
+    public static float AnHx;
+    public static float AnHy;
     public Vector3 Randomcell(int width, int height)
    {
       //var r = new Random();
@@ -18,6 +20,8 @@ public class anchorlocationH : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        AnHx = transform.position.x;
+        AnHy = transform.position.y;
         if(Player.Infernalmazegen == true)
         {
             gameObject.transform.position = Randomcell(8,6);

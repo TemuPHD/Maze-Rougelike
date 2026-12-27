@@ -4,6 +4,8 @@ using UnityEngine;
 
 public class Hellplayermarker : MonoBehaviour
 {
+    public static float heldX;
+    public static float heldY;
     public Vector3 Randomcell(int width, int height)
    {
       //var r = new Random();
@@ -18,9 +20,20 @@ public class Hellplayermarker : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        heldX = transform.position.x;
+        heldY = transform.position.y;
         if(Player.Infernalmazegen == true)
         {
             gameObject.transform.position = Randomcell(8,6);
+        }
+        if(Hellpathcreate.generated == true)
+        {
+            hellmazewalls.checkittime = false;
+            Hellpathcreate.toanchor2 = false;
+            Hellpathcreate.toanchor1 = false;
+            Hellpathcreate.toPlayer = false;
+            Hellpathcreate.atPlayerx = false;
+            Hellpathcreate.generated = false;
         }
     }
 }
