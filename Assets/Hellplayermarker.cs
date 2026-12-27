@@ -22,8 +22,9 @@ public class Hellplayermarker : MonoBehaviour
     {
         heldX = transform.position.x;
         heldY = transform.position.y;
-        if(Player.Infernalmazegen == true)
+        if(Player.becausetheotherjustwontfuckingwork == true)
         {
+            Debug.Log("Doyoumove?");
             gameObject.transform.position = Randomcell(8,6);
         }
         if(Hellpathcreate.generated == true)
@@ -35,5 +36,9 @@ public class Hellplayermarker : MonoBehaviour
             Hellpathcreate.atPlayerx = false;
             Hellpathcreate.generated = false;
         }
+        if (Input.GetKeyDown(KeyCode.DownArrow))
+         {
+            gameObject.transform.position = Randomcell(8,6);
+         }
     }
 }

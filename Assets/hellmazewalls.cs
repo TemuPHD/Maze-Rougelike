@@ -27,14 +27,13 @@ public class hellmazewalls : MonoBehaviour
                 toggle = 0;
             }
         }
-        if(Player.Infernalmazegen == true)
+        if(Player.becausetheotherjustwontfuckingwork == true)
         {
             if(randomlock == false)
             {
                 toggle = Random.Range(0,2);
                 randomlock = true;
             }
-            Player.Infernalmazegen = false;
             checkittime = true;
         }
         else

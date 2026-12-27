@@ -5,6 +5,7 @@ using UnityEngine;
 public class funnyfalleffect : MonoBehaviour
 {
     public static bool Tutorialdone = false;
+    private bool triponce = false;
     // Start is called before the first frame update
     void Start()
     {
@@ -22,7 +23,11 @@ public class funnyfalleffect : MonoBehaviour
         if(gameObject.transform.position.y <= -487.2f)
         {
             Player.WelcometoHell = true;
+            if(triponce == false){
             Tutorialdone = true;
+            triponce = true;
+            Debug.Log("goingmorethanonce?");
+            }
         }
     }
 }

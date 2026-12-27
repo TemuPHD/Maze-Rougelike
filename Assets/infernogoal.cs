@@ -6,6 +6,8 @@ public class infernogoal : MonoBehaviour
 {
     public static float exitx;
     public static float exity;
+    public static bool idkanymore;
+    private bool avirtue = false;
     public Vector3 Randomcell(int width, int height)
    {
       //var r = new Random();
@@ -29,10 +31,11 @@ public class infernogoal : MonoBehaviour
     {
         exitx = transform.position.x;
         exity = transform.position.y;
-        if(Player.Infernalmazegen == true)
+        if(Player.becausetheotherjustwontfuckingwork == true)
         {
             Debug.Log("mazegenendgetsplaced");
             gameObject.transform.position = Randomcell(8,6);
+            Player.becausetheotherjustwontfuckingwork = false;
         }
     }
 }

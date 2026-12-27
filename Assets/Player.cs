@@ -25,6 +25,7 @@ public class Player : MonoBehaviour
       public static bool slashU = false;
       public static bool slashD = false;
       public static bool Infernalmazegen = false;
+      public static bool becausetheotherjustwontfuckingwork = false;
    public static float PlaXer;
    public static float PlaYer;
    public static float PlaZer;
@@ -3612,7 +3613,12 @@ if (rb.velocity.sqrMagnitude < 0.01f)
          swordtutorial = false;
          PlayerPrefs.SetFloat("Hellopened",1);
   PlayerPrefs.Save();
-         Infernalmazegen = true;
+         becausetheotherjustwontfuckingwork = true;
+         funnyfalleffect.Tutorialdone = false;
+      }
+      if(infernogoal.idkanymore == true)
+      {
+         Infernalmazegen = false;
       }
       if(INferno == true)
       {
@@ -3625,6 +3631,7 @@ if (rb.velocity.sqrMagnitude < 0.01f)
       if(Hellpathcreate.generated == true)
       {
          gameObject.transform.position = new Vector3(Hellplayermarker.heldX,Hellplayermarker.heldY,71.03f);
+         hellmazewalls.checkittime = false;
          Hellpathcreate.generated = false;
       }
       //DEV STUFF REMOVE FOR BUILDS

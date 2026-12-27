@@ -13,7 +13,7 @@ public class Seenoevil : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if(Player.Infernalmazegen == true)
+        if(Player.becausetheotherjustwontfuckingwork == true)
         {
           gameObject.transform.position = new Vector3(5.528451f,-126.5968f,62.57412f);  
         }

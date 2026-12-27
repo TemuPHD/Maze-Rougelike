@@ -22,7 +22,7 @@ public class anchorlocationH : MonoBehaviour
     {
         AnHx = transform.position.x;
         AnHy = transform.position.y;
-        if(Player.Infernalmazegen == true)
+        if(Player.becausetheotherjustwontfuckingwork == true)
         {
             gameObject.transform.position = Randomcell(8,6);
         }
