@@ -13,6 +13,7 @@ public class Hellpathcreate : MonoBehaviour
     public static bool atAnchor2x = false;
     public static bool atPlayerx = false;
     public static bool toPlayer = false;
+    public static bool primethisshit = false;
     // Start is called before the first frame update
     void Start()
     {
@@ -24,11 +25,20 @@ public class Hellpathcreate : MonoBehaviour
     {
         Currentx = transform.position.x;
         Currenty = transform.position.y;
+        if(Hellpathcreate.primethisshit == true)
+        {
+            gameObject.transform.position = new Vector3(infernogoal.exitx,infernogoal.exity,71.03f);
+            Player.becausetheotherjustwontfuckingwork = true;
+            Hellpathcreate.primethisshit = false;
+        }
+        if(Player.becausetheotherjustwontfuckingwork == true)
+        {
+            gameObject.transform.position = new Vector3(infernogoal.exitx,infernogoal.exity,71.03f);
+        }
         if(hellmazewalls.checkittime == true)
         {
             if(toanchor1 == false){
-            gameObject.transform.position = new Vector3(infernogoal.exitx,infernogoal.exity,71.03f);
-            toanchor1 = true;
+            StartCoroutine(WaitForFunction(0.1f));
             }
             else
             {
@@ -38,16 +48,16 @@ public class Hellpathcreate : MonoBehaviour
                     {
                         if(Mathf.Floor(Currentx) < Mathf.Floor(anchorlocationH.AnHx))
                         {
-                            gameObject.transform.position = new Vector3(0.3f+(Currentx),(Currenty),71.03f);
+                            gameObject.transform.position = new Vector3(0.5f+(Currentx),(Currenty),71.03f);
                         }
                         if(Mathf.Floor(Currentx) > Mathf.Floor(anchorlocationH.AnHx))
                         {
-                            gameObject.transform.position = new Vector3(-0.3f+(Currentx),(Currenty),71.03f);
+                            gameObject.transform.position = new Vector3(-0.5f+(Currentx),(Currenty),71.03f);
                         }
                         if(Mathf.Floor(Currentx) == Mathf.Floor(anchorlocationH.AnHx))
                         {
+                            gameObject.transform.position = new Vector3(0.21f+(Currentx),(Currenty),71.03f);
                             atAnchor1x = true;
-                            Debug.Log("reachesX");
                         }
 
                     }
@@ -55,16 +65,16 @@ public class Hellpathcreate : MonoBehaviour
                     {
                         if(Mathf.Floor(Currenty) < Mathf.Floor(anchorlocationH.AnHy))
                         {
-                            gameObject.transform.position = new Vector3((Currentx),0.3f+(Currenty),71.03f);
+                            gameObject.transform.position = new Vector3((Currentx),0.5f+(Currenty),71.03f);
                         }
                         if(Mathf.Floor(Currenty) > Mathf.Floor(anchorlocationH.AnHy))
                         {
-                            gameObject.transform.position = new Vector3((Currentx),-0.3f+(Currenty),71.03f);
+                            gameObject.transform.position = new Vector3((Currentx),-0.5f+(Currenty),71.03f);
                         }
                         if(Mathf.Floor(Currenty) == Mathf.Floor(anchorlocationH.AnHy))
                         {
+                            gameObject.transform.position = new Vector3((Currentx),-0.66f+(Currenty),71.03f);
                             toanchor2 = true;
-                            Debug.Log("reachesY");
                         }
                     }
                 }
@@ -77,14 +87,15 @@ public class Hellpathcreate : MonoBehaviour
                     {
                         if(Mathf.Floor(Currentx) < Mathf.Floor(anchorlocationH2.AnHx))
                         {
-                            gameObject.transform.position = new Vector3(0.3f+(Currentx),(Currenty),71.03f);
+                            gameObject.transform.position = new Vector3(0.5f+(Currentx),(Currenty),71.03f);
                         }
                         if(Mathf.Floor(Currentx) > Mathf.Floor(anchorlocationH2.AnHx))
                         {
-                            gameObject.transform.position = new Vector3(-0.3f+(Currentx),(Currenty),71.03f);
+                            gameObject.transform.position = new Vector3(-0.5f+(Currentx),(Currenty),71.03f);
                         }
                         if(Mathf.Floor(Currentx) == Mathf.Floor(anchorlocationH2.AnHx))
                         {
+                            gameObject.transform.position = new Vector3(0.21f+(Currentx),(Currenty),71.03f);
                             atAnchor2x = true;
                         }
 
@@ -93,14 +104,15 @@ public class Hellpathcreate : MonoBehaviour
                     {
                         if(Mathf.Floor(Currenty) < Mathf.Floor(anchorlocationH2.AnHy))
                         {
-                            gameObject.transform.position = new Vector3((Currentx),0.3f+(Currenty),71.03f);
+                            gameObject.transform.position = new Vector3((Currentx),0.5f+(Currenty),71.03f);
                         }
                         if(Mathf.Floor(Currenty) > Mathf.Floor(anchorlocationH2.AnHy))
                         {
-                            gameObject.transform.position = new Vector3((Currentx),-0.3f+(Currenty),71.03f);
+                            gameObject.transform.position = new Vector3((Currentx),-0.5f+(Currenty),71.03f);
                         }
-                        if(Mathf.Floor(Currenty) == Mathf.Floor(anchorlocationH2.AnHx))
+                        if(Mathf.Floor(Currenty) == Mathf.Floor(anchorlocationH2.AnHy))
                         {
+                             gameObject.transform.position = new Vector3((Currentx),-0.66f+(Currenty),71.03f);
                             toPlayer = true;
                         }
                     }
@@ -112,14 +124,15 @@ public class Hellpathcreate : MonoBehaviour
                     {
                         if(Mathf.Floor(Currentx) < Mathf.Floor(Hellplayermarker.heldX))
                         {
-                            gameObject.transform.position = new Vector3(0.3f+(Currentx),(Currenty),71.03f);
+                            gameObject.transform.position = new Vector3(0.5f+(Currentx),(Currenty),71.03f);
                         }
                         if(Mathf.Floor(Currentx) > Mathf.Floor(Hellplayermarker.heldX))
                         {
-                            gameObject.transform.position = new Vector3(-0.3f+(Currentx),(Currenty),71.03f);
+                            gameObject.transform.position = new Vector3(-0.5f+(Currentx),(Currenty),71.03f);
                         }
                         if(Mathf.Floor(Currentx) == Mathf.Floor(Hellplayermarker.heldX))
                         {
+                            gameObject.transform.position = new Vector3(0.21f+(Currentx),(Currenty),71.03f);
                             atPlayerx = true;
                         }
 
@@ -128,14 +141,15 @@ public class Hellpathcreate : MonoBehaviour
                     {
                         if(Mathf.Floor(Currenty) < Mathf.Floor(Hellplayermarker.heldY))
                         {
-                            gameObject.transform.position = new Vector3((Currentx),0.3f+(Currenty),71.03f);
+                            gameObject.transform.position = new Vector3((Currentx),0.5f+(Currenty),71.03f);
                         }
                         if(Mathf.Floor(Currenty) > Mathf.Floor(Hellplayermarker.heldY))
                         {
-                            gameObject.transform.position = new Vector3((Currentx),-0.3f+(Currenty),71.03f);
+                            gameObject.transform.position = new Vector3((Currentx),-0.5f+(Currenty),71.03f);
                         }
                         if(Mathf.Floor(Currenty) == Mathf.Floor(Hellplayermarker.heldY))
                         {
+                            gameObject.transform.position = new Vector3((Currentx),-0.66f+(Currenty),71.03f);
                             generated = true;
                         }
                     }
@@ -143,5 +157,15 @@ public class Hellpathcreate : MonoBehaviour
                 }
             }
         }
+        else
+        {
+            gameObject.transform.position = new Vector3(infernogoal.exitx,infernogoal.exity,71.03f);
+        }
     }
+    IEnumerator WaitForFunction(float wait)
+{
+    yield return new WaitForSeconds(wait);
+    gameObject.transform.position = new Vector3(infernogoal.exitx,infernogoal.exity,71.03f);
+            toanchor1 = true;
+}
 }

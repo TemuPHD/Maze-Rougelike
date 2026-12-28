@@ -24,7 +24,6 @@ public class Hellplayermarker : MonoBehaviour
         heldY = transform.position.y;
         if(Player.becausetheotherjustwontfuckingwork == true)
         {
-            Debug.Log("Doyoumove?");
             gameObject.transform.position = Randomcell(8,6);
                         Player.becausetheotherjustwontfuckingwork = false;
                         hellmazewalls.checkittime = true;
@@ -36,7 +35,7 @@ public class Hellplayermarker : MonoBehaviour
             Hellpathcreate.toanchor1 = false;
             Hellpathcreate.toPlayer = false;
             Hellpathcreate.atPlayerx = false;
-            Hellpathcreate.generated = false;
+            //Hellpathcreate.generated = false;
         }
     }
 }

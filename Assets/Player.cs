@@ -2827,6 +2827,16 @@ public class Player : MonoBehaviour
     }
     private void OnCollisionEnter(Collision collision)
     {
+      if (collision.gameObject.CompareTag("Pandemonium"))
+      {
+         hellmazewalls.checkittime = false;
+            Hellpathcreate.toanchor2 = false;
+            Hellpathcreate.toanchor1 = false;
+            Hellpathcreate.toPlayer = false;
+            Hellpathcreate.atPlayerx = false;
+         gameObject.transform.position = new Vector3(-99,66,-999);
+         Hellpathcreate.primethisshit = true;
+      }
       if (collision.gameObject.CompareTag("Entrancetothenether"))
       {
          INferno = true;
@@ -3635,12 +3645,12 @@ if (rb.velocity.sqrMagnitude < 0.01f)
          Hellpathcreate.generated = false;
       }
       //DEV STUFF REMOVE FOR BUILDS
-      PlayerPrefs.SetFloat("metafile",0);
-  PlayerPrefs.Save();
-  PlayerPrefs.SetFloat("metafileG",0);
- PlayerPrefs.Save();
- PlayerPrefs.SetFloat("Hellopened",0);
-  PlayerPrefs.Save();
+      //PlayerPrefs.SetFloat("metafile",0);
+  //PlayerPrefs.Save();
+  //PlayerPrefs.SetFloat("metafileG",0);
+ //PlayerPrefs.Save();
+ //PlayerPrefs.SetFloat("Hellopened",0);
+ // PlayerPrefs.Save();
   
   //BattleTownReview Help stuff Remove post battletown
    if (Input.GetKeyDown(KeyCode.H))

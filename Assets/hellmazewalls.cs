@@ -20,9 +20,23 @@ public class hellmazewalls : MonoBehaviour
     {
         Wallx = transform.position.x;
         Wally = transform.position.y;
+        if (Mathf.Round(Wallx) == Mathf.Round(Hellpathcreate.Currentx))
+        {
+            if(Mathf.Round(Wally) == Mathf.Round(Hellpathcreate.Currenty))
+            {
+                toggle = 0;
+            }
+        }
         if (Mathf.Floor(Wallx) == Mathf.Floor(Hellpathcreate.Currentx))
         {
             if(Mathf.Floor(Wally) == Mathf.Floor(Hellpathcreate.Currenty))
+            {
+                toggle = 0;
+            }
+        }
+        if (Mathf.Ceil(Wallx) == Mathf.Ceil(Hellpathcreate.Currentx))
+        {
+            if(Mathf.Ceil(Wally) == Mathf.Ceil(Hellpathcreate.Currenty))
             {
                 toggle = 0;
             }

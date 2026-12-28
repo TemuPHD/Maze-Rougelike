@@ -17,9 +17,12 @@ public class Seenoevil : MonoBehaviour
         {
           gameObject.transform.position = new Vector3(5.528451f,-126.5968f,62.57412f);  
         }
-        if(Hellpathcreate.generated == true)
+        else{
+        if(Hellpathcreate.generated == false)
         {
+            if(hellmazewalls.checkittime == false)
             gameObject.transform.position = new Vector3(555.528451f,-5126.5968f,562.57412f);  
+        }
         }
     }
 }
