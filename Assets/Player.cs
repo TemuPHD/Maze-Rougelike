@@ -42,6 +42,7 @@ public class Player : MonoBehaviour
    private bool burst = false;
    private bool burstsight = false;
    private bool burstsightprime = false;
+   private bool preventstuckhd = false;
    private float direction = 10;
    private float yrot = 0;
    private float hellchecker = 0;
@@ -2829,6 +2830,13 @@ public class Player : MonoBehaviour
     }
     private void OnCollisionEnter(Collision collision)
     {
+      if (collision.gameObject.CompareTag("Hretry"))
+      {
+         hellwins = 0;
+         Helltimerforce.Helltime = false;
+         helltimer.wompwomp = false;
+         becausetheotherjustwontfuckingwork = true;
+      }
       if (collision.gameObject.CompareTag("Pshopitem"))
       {
          gameObject.transform.position = new Vector3(-999f,-14990.49f,-1998.87f);
@@ -2934,6 +2942,7 @@ public class Player : MonoBehaviour
             rb = GetComponent<Rigidbody>();
             rb.velocity = new Vector3(0.0f,0.0f,0.0f);
          gameObject.transform.position = Randomcell(9,4);
+         INferno = false;
       }
       if (collision.gameObject.CompareTag("Leave"))
       {
@@ -3652,6 +3661,9 @@ if (rb.velocity.sqrMagnitude < 0.01f)
       }
       if(Hellpathcreate.generated == true)
       {
+         UnityEngine.Rigidbody rb;
+            rb = GetComponent<Rigidbody>();
+            rb.velocity = new Vector3(0.0f,0.0f,0.0f);
          gameObject.transform.position = new Vector3(Hellplayermarker.heldX,Hellplayermarker.heldY,71.03f);
          hellmazewalls.checkittime = false;
          Hellpathcreate.generated = false;
@@ -3682,6 +3694,21 @@ if (rb.velocity.sqrMagnitude < 0.01f)
         rb = GetComponent<Rigidbody>();
         rb.velocity = new Vector3(0.0f,-9.0f,0.0f);
             }
+      }
+      if(helltimer.wompwomp == true)
+      {
+         if(preventstuckhd == false)
+         {
+            UnityEngine.Rigidbody rb;
+        rb = GetComponent<Rigidbody>();
+        rb.velocity = new Vector3(0.0f,0.0f,0.0f);
+        gameObject.transform.position = new Vector3(-1.55f,-140.49f,-82.22f);
+            preventstuckhd = true;
+         }
+      }
+      else
+      {
+         preventstuckhd = false;
       }
       //DEV STUFF REMOVE FOR BUILDS
       PlayerPrefs.SetFloat("metafile",0);

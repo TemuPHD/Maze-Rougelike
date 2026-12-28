@@ -33,6 +33,7 @@ TagManager:
   - Blade
   - Pandemonium
   - Pshopitem
+  - Hretry
   layers:
   - Default
   - TransparentFX
