@@ -4,9 +4,15 @@
 		<type fullname="alilfunnytile" preserve="nothing"/>
 		<type fullname="Anchorlocation" preserve="nothing"/>
 		<type fullname="Anchorlocation2" preserve="nothing"/>
+		<type fullname="anchorlocationH" preserve="nothing"/>
+		<type fullname="anchorlocationH2" preserve="nothing"/>
+		<type fullname="ArrowDpieces" preserve="nothing"/>
+		<type fullname="arrowLpieces" preserve="nothing"/>
 		<type fullname="arrowplaceB" preserve="nothing"/>
 		<type fullname="arrowplaceM" preserve="nothing"/>
 		<type fullname="arrowplaceT" preserve="nothing"/>
+		<type fullname="arrowRpieces" preserve="nothing"/>
+		<type fullname="ArrowUpieces" preserve="nothing"/>
 		<type fullname="banetrack5" preserve="nothing"/>
 		<type fullname="bigmashyspikeplate" preserve="nothing"/>
 		<type fullname="BlaDe" preserve="nothing"/>
@@ -516,6 +522,7 @@
 		<type fullname="Exitlocation" preserve="nothing"/>
 		<type fullname="fakewalls" preserve="nothing"/>
 		<type fullname="fullbasesong" preserve="nothing"/>
+		<type fullname="funnyfalleffect" preserve="nothing"/>
 		<type fullname="funnyplace" preserve="nothing"/>
 		<type fullname="funnyplace2" preserve="nothing"/>
 		<type fullname="funnyplace3" preserve="nothing"/>
@@ -533,6 +540,9 @@
 		<type fullname="HandeR" preserve="nothing"/>
 		<type fullname="HandeU" preserve="nothing"/>
 		<type fullname="Hellgate" preserve="nothing"/>
+		<type fullname="hellmazewalls" preserve="nothing"/>
+		<type fullname="Hellpathcreate" preserve="nothing"/>
+		<type fullname="Hellplayermarker" preserve="nothing"/>
 		<type fullname="hidesight" preserve="nothing"/>
 		<type fullname="ice" preserve="nothing"/>
 		<type fullname="iceaudio" preserve="nothing"/>
@@ -543,6 +553,7 @@
 		<type fullname="Iceplace5" preserve="nothing"/>
 		<type fullname="Iceplace6" preserve="nothing"/>
 		<type fullname="imposterwall" preserve="nothing"/>
+		<type fullname="infernogoal" preserve="nothing"/>
 		<type fullname="keyI" preserve="nothing"/>
 		<type fullname="KeyII" preserve="nothing"/>
 		<type fullname="keyposition" preserve="nothing"/>
@@ -550,6 +561,7 @@
 		<type fullname="konamicheck" preserve="nothing"/>
 		<type fullname="Lethalwalls" preserve="nothing"/>
 		<type fullname="Lockedinready" preserve="nothing"/>
+		<type fullname="LRbase" preserve="nothing"/>
 		<type fullname="movingwallhoriz" preserve="nothing"/>
 		<type fullname="movingwalls" preserve="nothing"/>
 		<type fullname="movingwallverti" preserve="nothing"/>
@@ -568,7 +580,9 @@
 		<type fullname="Player" preserve="nothing"/>
 		<type fullname="reverseclone" preserve="nothing"/>
 		<type fullname="sdistortaudio" preserve="nothing"/>
+		<type fullname="Seenoevil" preserve="nothing"/>
 		<type fullname="showlock" preserve="nothing"/>
+		<type fullname="SlashTutorialText" preserve="nothing"/>
 		<type fullname="slipnslide" preserve="nothing"/>
 		<type fullname="somethingsomethinglethalcompanysomething" preserve="nothing"/>
 		<type fullname="specialwallbecausetryingtoaddittoanormalwallhashellishbugs" preserve="nothing"/>
@@ -591,6 +605,12 @@
 		<type fullname="topreventaspeedyinstadeath" preserve="nothing"/>
 		<type fullname="topreventinstadeath" preserve="nothing"/>
 		<type fullname="trueentrancemazesong" preserve="nothing"/>
+		<type fullname="TutorialbreakD" preserve="nothing"/>
+		<type fullname="TutorialbreakL" preserve="nothing"/>
+		<type fullname="TutorialbreakR" preserve="nothing"/>
+		<type fullname="TutorialbreakU" preserve="nothing"/>
+		<type fullname="UDbase" preserve="nothing"/>
+		<type fullname="UDtext" preserve="nothing"/>
 		<type fullname="vertiblockswap" preserve="nothing"/>
 		<type fullname="Visiontrack" preserve="nothing"/>
 		<type fullname="wallchance" preserve="nothing"/>

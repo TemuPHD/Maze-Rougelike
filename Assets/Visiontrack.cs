@@ -16,16 +16,26 @@ public class Visiontrack : MonoBehaviour
     {
         if(Player.INferno == true)
         {
+            if(helltimer.wompwomp == true)
+            {
+                gameObject.transform.position = new Vector3(1.4f,-134f,-106.2f);
+            }
+            else{
             if(Player.swordtutorial == true)
             {
                 gameObject.transform.position = new Vector3(389.9f,-242.1f,-45);
             }
             else
             {
-                if(Player.Infernalmazegen = true)
+                if(Player.hellshop == true)
+                    {
+                        gameObject.transform.position = new Vector3(6,-134,-41.8f);
+                    }
+                else
                 {
                     gameObject.transform.position = new Vector3(6,-134,41);
                 }
+            }
             }
         }
         else{

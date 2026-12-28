@@ -20,6 +20,7 @@ public class Player : MonoBehaviour
       public static bool INferno = false;
       public static bool swordtutorial = false;
          public static bool WelcometoHell = false;
+         public static bool hellshop = false;
       public static bool slashL = false;
       public static bool slashR = false;
       public static bool slashU = false;
@@ -34,6 +35,7 @@ public class Player : MonoBehaviour
    public static float Gamblewins;
     public static float color = 1;
     public static float Musiclevel = 0;
+    public static float hellwins;
    private bool muddy = false;
    private bool icy = false;
    private bool disort = false;
@@ -2827,15 +2829,23 @@ public class Player : MonoBehaviour
     }
     private void OnCollisionEnter(Collision collision)
     {
+      if (collision.gameObject.CompareTag("Pshopitem"))
+      {
+         gameObject.transform.position = new Vector3(-999f,-14990.49f,-1998.87f);
+         Hellpathcreate.primethisshit = true;
+         hellshop = false;
+      }
       if (collision.gameObject.CompareTag("Pandemonium"))
       {
+         helltimer.calltime = false;
          hellmazewalls.checkittime = false;
             Hellpathcreate.toanchor2 = false;
             Hellpathcreate.toanchor1 = false;
             Hellpathcreate.toPlayer = false;
             Hellpathcreate.atPlayerx = false;
-         gameObject.transform.position = new Vector3(-99,66,-999);
-         Hellpathcreate.primethisshit = true;
+            hellshop = true;
+            hellwins = hellwins + 1;
+         gameObject.transform.position = new Vector3(-1.55f,-140.49f,-18.87f);
       }
       if (collision.gameObject.CompareTag("Entrancetothenether"))
       {
@@ -3204,6 +3214,7 @@ if (rb.velocity.sqrMagnitude < 0.01f)
       Player.PlaXer = transform.position.x;
       Player.PlaYer = transform.position.y;
       Player.PlaZer = transform.position.z;
+      if(INferno == false){
       if(Pathcreate.pathdone == true){
          m_Rigidbody.constraints = RigidbodyConstraints.FreezeRotation;
          if(konamicheck.kunami == true)
@@ -3452,6 +3463,7 @@ if (rb.velocity.sqrMagnitude < 0.01f)
      }
          }
       }
+    }
       if(Player.inshop == true)
       {
          m_Rigidbody.constraints = RigidbodyConstraints.FreezeRotation;
@@ -3644,13 +3656,40 @@ if (rb.velocity.sqrMagnitude < 0.01f)
          hellmazewalls.checkittime = false;
          Hellpathcreate.generated = false;
       }
+      if(INferno == true)
+      {
+         if (Input.GetKeyDown(KeyCode.D))
+            {
+               UnityEngine.Rigidbody rb;
+        rb = GetComponent<Rigidbody>();
+        rb.velocity = new Vector3(9.0f,0.0f,0.0f);
+            }
+            if (Input.GetKeyDown(KeyCode.A))
+            {
+               UnityEngine.Rigidbody rb;
+        rb = GetComponent<Rigidbody>();
+        rb.velocity = new Vector3(-9.0f,0.0f,0.0f);
+            }
+            if (Input.GetKeyDown(KeyCode.W))
+            {
+               UnityEngine.Rigidbody rb;
+        rb = GetComponent<Rigidbody>();
+        rb.velocity = new Vector3(0.0f,9.0f,0.0f);
+            }
+            if (Input.GetKeyDown(KeyCode.S))
+            {
+               UnityEngine.Rigidbody rb;
+        rb = GetComponent<Rigidbody>();
+        rb.velocity = new Vector3(0.0f,-9.0f,0.0f);
+            }
+      }
       //DEV STUFF REMOVE FOR BUILDS
-      //PlayerPrefs.SetFloat("metafile",0);
-  //PlayerPrefs.Save();
-  //PlayerPrefs.SetFloat("metafileG",0);
- //PlayerPrefs.Save();
- //PlayerPrefs.SetFloat("Hellopened",0);
- // PlayerPrefs.Save();
+      PlayerPrefs.SetFloat("metafile",0);
+  PlayerPrefs.Save();
+  PlayerPrefs.SetFloat("metafileG",0);
+ PlayerPrefs.Save();
+ PlayerPrefs.SetFloat("Hellopened",0);
+ PlayerPrefs.Save();
   
   //BattleTownReview Help stuff Remove post battletown
    if (Input.GetKeyDown(KeyCode.H))

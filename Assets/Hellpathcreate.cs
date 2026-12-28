@@ -149,6 +149,7 @@ public class Hellpathcreate : MonoBehaviour
                         }
                         if(Mathf.Floor(Currenty) == Mathf.Floor(Hellplayermarker.heldY))
                         {
+                            helltimer.calltime = true;
                             gameObject.transform.position = new Vector3((Currentx),-0.66f+(Currenty),71.03f);
                             generated = true;
                         }
