@@ -36,6 +36,8 @@ public class Player : MonoBehaviour
     public static float color = 1;
     public static float Musiclevel = 0;
     public static float hellwins;
+    public static float besthellwins;
+    public static float coincount;
    private bool muddy = false;
    private bool icy = false;
    private bool disort = false;
@@ -61,6 +63,8 @@ public class Player : MonoBehaviour
       {
          WelcometoHell = true;
       }
+      coincount = PlayerPrefs.GetFloat("Mazemoney");
+      besthellwins = PlayerPrefs.GetFloat("Hellscore");
         BestWins=PlayerPrefs.GetFloat("metafile");
         Gamblewins=PlayerPrefs.GetFloat("metafileG");
       m_Rigidbody = GetComponent<Rigidbody>();
@@ -2830,8 +2834,19 @@ public class Player : MonoBehaviour
     }
     private void OnCollisionEnter(Collision collision)
     {
+      if (collision.gameObject.CompareTag("Money"))
+      {
+         coincount = coincount + 1;
+      }
       if (collision.gameObject.CompareTag("Hretry"))
       {
+         if(hellwins > besthellwins)
+         {
+            besthellwins = hellwins;
+            PlayerPrefs.SetFloat("Hellscore",besthellwins);
+  PlayerPrefs.Save();
+         }
+         coincount = Mathf.Floor(coincount/2);
          hellwins = 0;
          Helltimerforce.Helltime = false;
          helltimer.wompwomp = false;
@@ -2917,6 +2932,12 @@ public class Player : MonoBehaviour
       }
       if (collision.gameObject.CompareTag("Retry"))
       {
+         if(INferno == true)
+         {
+            coincount = Mathf.Floor(coincount/2);
+            PlayerPrefs.SetFloat("Mazemoney",Player.coincount);
+  PlayerPrefs.Save();
+         }
          Player.gameovermusic = false;
          if(Gamblemode.LETSGOGAMBLING == true)
          {
@@ -2946,6 +2967,12 @@ public class Player : MonoBehaviour
       }
       if (collision.gameObject.CompareTag("Leave"))
       {
+         if(INferno == true)
+         {
+            coincount = Mathf.Floor(coincount/2);
+            PlayerPrefs.SetFloat("Mazemoney",Player.coincount);
+  PlayerPrefs.Save();
+         }
          if(Gamblemode.LETSGOGAMBLING == true)
          {
           if(Player.Wins > Gamblewins)
@@ -3717,6 +3744,10 @@ if (rb.velocity.sqrMagnitude < 0.01f)
  PlayerPrefs.Save();
  PlayerPrefs.SetFloat("Hellopened",0);
  PlayerPrefs.Save();
+ PlayerPrefs.SetFloat("Hellscore",0);
+  PlayerPrefs.Save();
+  //PlayerPrefs.SetFloat("Mazemoney",0);
+  //PlayerPrefs.Save();
   
   //BattleTownReview Help stuff Remove post battletown
    if (Input.GetKeyDown(KeyCode.H))

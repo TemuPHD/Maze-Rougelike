@@ -141,11 +141,11 @@ public class Hellpathcreate : MonoBehaviour
                     {
                         if(Mathf.Floor(Currenty) < Mathf.Floor(Hellplayermarker.heldY))
                         {
-                            gameObject.transform.position = new Vector3((Currentx),0.5f+(Currenty),71.03f);
+                            gameObject.transform.position = new Vector3((Currentx),0.1f+(Currenty),71.03f);
                         }
                         if(Mathf.Floor(Currenty) > Mathf.Floor(Hellplayermarker.heldY))
                         {
-                            gameObject.transform.position = new Vector3((Currentx),-0.5f+(Currenty),71.03f);
+                            gameObject.transform.position = new Vector3((Currentx),-0.1f+(Currenty),71.03f);
                         }
                         if(Mathf.Floor(Currenty) == Mathf.Floor(Hellplayermarker.heldY))
                         {
