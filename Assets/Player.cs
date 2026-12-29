@@ -3747,14 +3747,14 @@ if (rb.velocity.sqrMagnitude < 0.01f)
          preventstuckhd = false;
       }
       //DEV STUFF REMOVE FOR BUILDS
-      PlayerPrefs.SetFloat("metafile",0);
-  PlayerPrefs.Save();
-  PlayerPrefs.SetFloat("metafileG",0);
- PlayerPrefs.Save();
- PlayerPrefs.SetFloat("Hellopened",0);
- PlayerPrefs.Save();
- PlayerPrefs.SetFloat("Hellscore",0);
-  PlayerPrefs.Save();
+      //PlayerPrefs.SetFloat("metafile",0);
+  //PlayerPrefs.Save();
+ // PlayerPrefs.SetFloat("metafileG",0);
+// PlayerPrefs.Save();
+ //PlayerPrefs.SetFloat("Hellopened",0);
+ //PlayerPrefs.Save();
+ //PlayerPrefs.SetFloat("Hellscore",0);
+  //PlayerPrefs.Save();
   //PlayerPrefs.SetFloat("Mazemoney",0);
   //PlayerPrefs.Save();
   
