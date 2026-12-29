@@ -36,6 +36,7 @@ TagManager:
   - Hretry
   - Money
   - Flames
+  - ucheck
   layers:
   - Default
   - TransparentFX

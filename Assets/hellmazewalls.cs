@@ -4,6 +4,7 @@ using UnityEngine;
 
 public class hellmazewalls : MonoBehaviour
 {
+    Rigidbody m_Rigidbody;
     private float toggle = 1;
     private bool randomlock = false;
     public static bool checkittime = false;
@@ -12,9 +13,18 @@ public class hellmazewalls : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
-        
+              m_Rigidbody = GetComponent<Rigidbody>();
+        m_Rigidbody.constraints = 
+            RigidbodyConstraints.FreezePosition | 
+            RigidbodyConstraints.FreezeRotation;
     }
-
+void OnTriggerEnter(Collider checks)
+    {
+      if (checks.CompareTag("ucheck"))
+        {
+       updownfirecheck.set = true;
+        }
+    }
     // Update is called once per frame
     void Update()
     {

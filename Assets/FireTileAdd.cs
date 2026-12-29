@@ -91,6 +91,9 @@ private void OnCollisionEnter(Collision collision)
         }
         else
         {
+            hellchoice1 = 0;
+            hellchoice2 = 0;
+            hellchoice3 = 0;
             gameObject.transform.position = new Vector3(gameObject.transform.position.x,gameObject.transform.position.y,-66);
         }
     }
