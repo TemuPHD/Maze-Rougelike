@@ -27,6 +27,7 @@ public class Player : MonoBehaviour
       public static bool slashD = false;
       public static bool Infernalmazegen = false;
       public static bool becausetheotherjustwontfuckingwork = false;
+      public static bool onfire = false;
    public static float PlaXer;
    public static float PlaYer;
    public static float PlaZer;
@@ -78,6 +79,10 @@ public class Player : MonoBehaviour
     // Update is called once per frame
         void OnTriggerEnter(Collider mud)
     {
+      if (mud.CompareTag("Flames"))
+        {
+        onfire = true;
+        }
       if (mud.CompareTag("mud"))
         {
         muddy = true;
@@ -2779,6 +2784,10 @@ public class Player : MonoBehaviour
    }
     void OnTriggerExit(Collider mud)
     {
+      if (mud.CompareTag("Flames"))
+      {
+         helltimer.cooloff = true;
+      }
       if (mud.CompareTag("Decent"))
       {
          goingdown = false;

@@ -4,7 +4,6 @@ using UnityEngine;
 
 public class Coin : MonoBehaviour
 {
-    private bool activatationcodes = false;
     private bool firstgen = false;
     private float moneyodds = 0;
     // Start is called before the first frame update
@@ -39,15 +38,7 @@ void OnTriggerEnter(Collider Coin)
             }
             if(Player.hellshop == true)
             {
-                if(activatationcodes = false)
-                {
-                    moneyodds = Random.Range(1,9);
-                    activatationcodes = true;
-                }
-            }
-            else
-            {
-                activatationcodes = false;
+                firstgen = false;
             }
             if(moneyodds == 6)
             {

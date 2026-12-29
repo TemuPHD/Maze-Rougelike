@@ -84,6 +84,14 @@ private void OnCollisionEnter(Collision collision)
                 }
             }
             }
+            else
+            {
+                gameObject.transform.position = new Vector3(gameObject.transform.position.x,gameObject.transform.position.y,-66);
+            }
+        }
+        else
+        {
+            gameObject.transform.position = new Vector3(gameObject.transform.position.x,gameObject.transform.position.y,-66);
         }
     }
 }

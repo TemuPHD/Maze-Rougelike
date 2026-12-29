@@ -35,6 +35,7 @@ TagManager:
   - Pshopitem
   - Hretry
   - Money
+  - Flames
   layers:
   - Default
   - TransparentFX

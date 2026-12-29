@@ -61,5 +61,17 @@ public class hellmazewalls : MonoBehaviour
             {
                 gameObject.transform.position = new Vector3(gameObject.transform.position.x,gameObject.transform.position.y,71.03f);
             }
+            if(Player.hellshop == true)
+        {
+            if(randomlock == false)
+            {
+                toggle = Random.Range(0,2);
+                randomlock = true;
+            }
+        }
+        else
+        {
+            randomlock = false;
+        }
     }
 }
